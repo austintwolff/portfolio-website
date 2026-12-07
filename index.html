@@ -1,395 +1,355 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Austin Wolff - Developer Portfolio. Showcasing innovative web applications and projects.">
-    <title>Austin Wolff | Developer Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Austin Wolff - Wolffpedia, the free portfolio</title>
+<meta name="description" content="Austin Wolff is a technology strategy consultant who designs and ships his own software. His projects, background, résumé and contact details.">
+<meta property="og:title" content="Austin Wolff">
+<meta property="og:description" content="Technology strategy consultant and builder of software. Projects, background, résumé and contact.">
+<meta property="og:type" content="profile">
+<meta property="og:image" content="https://austintwolff.github.io/portfolio-website/images/headshot.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="wiki.css">
+<!-- Marks the page as scripted before it paints, so only the selected project is shown. -->
+<script>document.documentElement.className = 'js';</script>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-brand">Austin Wolff</div>
-            <ul class="nav-menu">
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-            <button class="hamburger" id="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
+<a class="skip" href="#content">Jump to content</a>
+
+<div id="wrapper">
+
+  <aside id="sidebar" aria-label="Site navigation">
+    <a id="logo" href="#top" title="Back to the top">
+      <img src="images/headshot.jpg" alt="Austin Wolff" width="132" height="132">
+      <span class="wordmark">Wolffpedia</span>
+      <span class="tagline">The Free Portfolio</span>
+    </a>
+
+    <nav class="portlet" aria-labelledby="p-navigation">
+      <h2 id="p-navigation">navigation</h2>
+      <ul>
+        <li><a href="#top">Main page</a></li>
+        <li><a href="#built">Things he has built</a></li>
+        <li><a href="#about">Background</a></li>
+        <li><a href="#highlights">Career highlights</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title">
-                    Hi, I'm <span class="highlight">Austin Wolff</span>
-                </h1>
-                <p class="hero-subtitle">Technology Strategy Consultant & Developer</p>
-                <p class="hero-description">
-                    I help higher education institutions transform their technology landscape while building
-                    innovative applications that leverage AI and modern web technologies.
-                </p>
-                <div class="hero-cta">
-                    <a href="#projects" class="btn btn-primary">View My Work</a>
-                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
-                </div>
-            </div>
+    <nav class="portlet" aria-labelledby="p-projects">
+      <h2 id="p-projects">projects</h2>
+      <ul>
+        <li><a href="#momentum">Momentum</a></li>
+        <li><a href="#hyperdrama-rig">Hyperdrama Rig</a></li>
+        <li><a href="#melodic-mix">Melodic Mix</a></li>
+        <li><a href="#counter-strike">Counter Strike</a></li>
+        <li><a href="#active-listener">Active Listener Copilot</a></li>
+        <li><a class="new" href="#farsight" title="Under construction">Farsight</a></li>
+      </ul>
+    </nav>
+
+    <nav class="portlet" aria-labelledby="p-toolbox">
+      <h2 id="p-toolbox">toolbox</h2>
+      <ul>
+        <li><a href="Austin-Wolff-Resume.pdf" download>Download résumé</a></li>
+        <li><a href="mailto:austinwolff98@gmail.com">Send an email</a></li>
+        <li><a href="https://github.com/austintwolff">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/awolff98/">LinkedIn</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <div id="column">
+    <div id="topbar">
+      <ul id="tabs">
+        <li class="selected"><a href="#top" aria-current="page">article</a></li>
+        <li><a href="#built">projects</a></li>
+        <li><a href="#about">background</a></li>
+        <li><a href="#highlights">résumé</a></li>
+        <li><a href="#contact">contact</a></li>
+      </ul>
+      <ul id="personal">
+        <li><a href="https://github.com/austintwolff/portfolio-website">view source</a></li>
+      </ul>
+    </div>
+
+    <main id="content">
+      <header class="titlebar" id="top">
+        <img class="title-portrait" src="images/headshot.jpg" alt="" width="64" height="64">
+        <div>
+          <h1>Austin Wolff</h1>
+          <p id="siteSub">From Wolffpedia, the free portfolio</p>
         </div>
-    </section>
+      </header>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="about-image">
-                    <img src="images/headshot.jpg" alt="Austin Wolff" class="headshot">
-                </div>
-                <div class="about-text">
-                    <p>
-                        I'm a Technology Strategy Consultant at Deloitte, where I help higher education institutions
-                        streamline operations, strengthen cybersecurity, modernize infrastructure, and align their
-                        technology portfolios with long-term institutional goals—including AI, research computing,
-                        and cloud readiness.
-                    </p>
-                    <p>
-                        With a background in biochemistry from the University of Texas and over three years at Deloitte,
-                        I bring an analytical mindset to every engagement. I specialize in translating technical issues
-                        into strategic recommendations for senior leadership, bridging the gap between IT operations and
-                        executive decision-making.
-                    </p>
-                    <p>
-                        Beyond consulting, I'm passionate about building innovative applications that leverage AI and
-                        modern web technologies to solve real problems. I use coding as a creative outlet to explore
-                        emerging technologies and bring ideas to life.
-                    </p>
-                    <div class="skills">
-                        <h3>Technologies I Work With</h3>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Python</span>
-                            <span class="skill-tag">JavaScript</span>
-                            <span class="skill-tag">AI/ML Integration</span>
-                            <span class="skill-tag">Technology Strategy</span>
-                            <span class="skill-tag">Higher Education IT</span>
-                            <span class="skill-tag">Cybersecurity</span>
-                            <span class="skill-tag">Cloud Computing</span>
-                            <span class="skill-tag">Web Development</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <table class="infobox">
+        <caption>Austin Wolff</caption>
+        <tbody>
+          <tr><th scope="row">Occupation</th><td>Technology strategy consultant</td></tr>
+          <tr><th scope="row">Employer</th><td>Deloitte</td></tr>
+          <tr><th scope="row">Clients</th><td>Colleges and universities</td></tr>
+          <tr><th scope="row">Education</th><td>Biochemistry, University&nbsp;of&nbsp;Texas</td></tr>
+          <tr><th scope="row">Builds with</th><td>TypeScript, React Native, Python, JavaScript</td></tr>
+          <tr><th scope="row">Notable work</th><td><a href="#momentum"><i>Momentum</i></a></td></tr>
+          <tr><th scope="row">Reach him</th><td><a href="mailto:austinwolff98@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/awolff98/">LinkedIn</a> · <a href="https://github.com/austintwolff">GitHub</a></td></tr>
+        </tbody>
+      </table>
+
+      <p class="lead">
+        <b>Austin Wolff</b> is a technology strategy consultant at Deloitte and a builder of software.
+        In his day job he assesses and plans technology for large colleges and universities. On his own
+        time he designs and ships apps: a mobile workout tracker, several things that run in a browser
+        tab, and whatever he is curious about next.
+      </p>
+      <p>
+        This page collects that work, a short account of his career, and the ways to reach him.
+      </p>
+
+      <nav id="toc" aria-labelledby="toc-title">
+        <div class="toc-head">
+          <b id="toc-title">Contents</b>
+          <span class="toc-toggle">[<button type="button" id="toc-button" aria-expanded="true" aria-controls="toc-list">hide</button>]</span>
         </div>
-    </section>
+        <ol id="toc-list">
+          <li><a href="#built">Things he has built</a></li>
+          <li><a href="#about">Background</a>
+            <ol>
+              <li><a href="#consulting">Consulting</a></li>
+              <li><a href="#building">Building</a></li>
+            </ol>
+          </li>
+          <li><a href="#highlights">Career highlights</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ol>
+      </nav>
 
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
-        <div class="container">
-            <h2 class="section-title">Consulting Experience</h2>
-            <p class="experience-subtitle">Scroll or swipe to explore →</p>
-            <div class="experience-wrapper">
-                <button class="experience-nav experience-nav-left" id="expScrollLeft">‹</button>
-                <div class="experience-grid" id="experienceGrid">
+      <h2 id="built">Things he has built</h2>
+      <p>
+        Six projects. Pick one with the arrows or by its icon, then open it. The grey one is still
+        being built.
+      </p>
 
-                <!-- Experience 1: IT Assessments for Higher Education -->
-                <div class="experience-card">
-                    <div class="experience-image">
-                        <div class="experience-placeholder">
-                            <span class="experience-icon">🎓</span>
-                        </div>
-                    </div>
-                    <div class="experience-content">
-                        <h3 class="experience-title">IT Assessments for Higher Education</h3>
-                        <p class="experience-description">
-                            Conducted comprehensive IT landscape assessments for large colleges and universities,
-                            evaluating technology infrastructure, identifying gaps, and providing strategic recommendations
-                            to institutional leadership.
-                        </p>
-                        <div class="experience-tags">
-                            <span class="exp-tag">Higher Education</span>
-                            <span class="exp-tag">IT Strategy</span>
-                            <span class="exp-tag">Infrastructure</span>
-                        </div>
-                        <div class="experience-highlights">
-                            <ul>
-                                <li>AI readiness and capabilities assessment</li>
-                                <li>Data center infrastructure evaluation</li>
-                                <li>On-premises storage analysis</li>
-                                <li>Cloud readiness and migration planning</li>
-                                <li>Research computing infrastructure review</li>
-                                <li>Cybersecurity posture assessment</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
+      <section class="shelf" aria-label="Projects">
+        <button type="button" class="shelf-arrow" id="shelf-prev" aria-label="Previous project">&#9664;</button>
+        <ul class="shelf-icons" id="shelf-icons">
+          <li><a href="#momentum" data-project="momentum"><img src="images/icons/momentum.png" alt="" width="72" height="72"><span>Momentum</span></a></li>
+          <li><a href="#hyperdrama-rig" data-project="hyperdrama-rig"><img src="images/icons/hyperdrama-rig.svg" alt="" width="72" height="72"><span>Hyperdrama Rig</span></a></li>
+          <li><a href="#melodic-mix" data-project="melodic-mix"><img src="images/icons/melodic-mix.svg" alt="" width="72" height="72"><span>Melodic Mix</span></a></li>
+          <li><a href="#counter-strike" data-project="counter-strike"><img src="images/icons/counter-strike.svg" alt="" width="72" height="72"><span>Counter Strike</span></a></li>
+          <li><a href="#active-listener" data-project="active-listener"><img src="images/icons/active-listener.svg" alt="" width="72" height="72"><span>Active Listener</span></a></li>
+          <li><a href="#farsight" data-project="farsight" class="under-construction"><img src="images/icons/farsight.png" alt="" width="72" height="72"><span>Farsight</span><em>under construction</em></a></li>
+        </ul>
+        <button type="button" class="shelf-arrow" id="shelf-next" aria-label="Next project">&#9654;</button>
+      </section>
 
-                <!-- Placeholder for Future Experience -->
-                <div class="experience-card experience-placeholder-card">
-                    <div class="experience-image">
-                        <div class="experience-placeholder">
-                            <span class="experience-icon">➕</span>
-                        </div>
-                    </div>
-                    <div class="experience-content">
-                        <h3 class="experience-title">More Experience Coming Soon</h3>
-                        <p class="experience-description">
-                            Additional consulting engagements and experience will be added here.
-                            Check back for updates on strategic technology initiatives and transformations.
-                        </p>
-                    </div>
-                </div>
-
-                </div>
-                <button class="experience-nav experience-nav-right" id="expScrollRight">›</button>
-            </div>
+      <div class="feature" id="feature">
+        <div class="feature-head">
+          <span>Selected project</span>
+          <span id="feature-count" aria-live="polite"></span>
         </div>
-    </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
-            <p class="projects-subtitle">Scroll or swipe to explore →</p>
-            <div class="projects-wrapper">
-                <button class="project-nav project-nav-left" id="scrollLeft">‹</button>
-                <div class="projects-grid" id="projectsGrid">
+        <article class="project" id="momentum">
+          <figure class="thumb portrait">
+            <a href="images/shots/momentum.jpg"><img src="images/shots/momentum.jpg" alt="Momentum's sign-in screen on a phone" width="390" height="844" loading="lazy"></a>
+            <figcaption>The way in. Everything past it is tied to an account.</figcaption>
+          </figure>
+          <h3><a href="https://austintwolff.github.io/momentum/">Momentum</a></h3>
+          <p>
+            A workout tracker that turns training into a score. It logs every set, flags personal
+            records as they happen, and tracks progression, training load and consistency over time.
+            Formerly <i>Rep Logic</i>.
+          </p>
+          <dl class="facts">
+            <dt>Kind</dt><dd>Mobile app, also on the web</dd>
+            <dt>Built with</dt><dd>React Native (Expo), TypeScript, Supabase</dd>
+            <dt>Status</dt><dd>Live</dd>
+          </dl>
+          <p class="actions">
+            <a class="button" href="https://austintwolff.github.io/momentum/">Use it <span aria-hidden="true">&raquo;</span></a>
+            <a href="https://github.com/austintwolff/momentum">Source code</a>
+            <span class="note">Needs a free account.</span>
+          </p>
+        </article>
 
-                <!-- Project 1: Rep Logic -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <span class="project-icon">💪</span>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Rep Logic</h3>
-                        <p class="project-description">
-                            A full-featured gamified workout tracking app with RPG-style progression. Earn points for every set with
-                            Balatro-inspired score animations, level up 12 individual muscle groups, and equip charms and runes to boost your gains.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">React Native</span>
-                            <span class="tech-tag">Expo</span>
-                            <span class="tech-tag">Supabase</span>
-                            <span class="tech-tag">TypeScript</span>
-                        </div>
-                        <div class="project-features">
-                            <ul>
-                                <li>Balatro-style animated score breakdowns</li>
-                                <li>Muscle leveling system with XP progression</li>
-                                <li>Charms (per-exercise bonuses) & Runes (per-workout effects)</li>
-                                <li>Charm drops with rarity tiers after workouts</li>
-                            </ul>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://austintwolff.github.io/rep-logic/" class="btn btn-small btn-primary" target="_blank">Launch App</a>
-                            <a href="https://github.com/austintwolff/rep-logic" class="btn btn-small btn-secondary" target="_blank">GitHub</a>
-                        </div>
-                    </div>
-                </div>
+        <article class="project" id="hyperdrama-rig">
+          <figure class="thumb">
+            <a href="images/shots/hyperdrama-rig.jpg"><img src="images/shots/hyperdrama-rig.jpg" alt="A dark 3D concert stage with a crowd in front of it" width="900" height="562" loading="lazy"></a>
+            <figcaption>The stage before the track starts.</figcaption>
+          </figure>
+          <h3><a href="lightshow/">Hyperdrama Rig</a></h3>
+          <p>
+            A concert lighting rig in 3D. Load a track and it works out the tempo and the sections,
+            then programs a light show to it that you can watch from the pit, the side or front of
+            house.
+          </p>
+          <dl class="facts">
+            <dt>Kind</dt><dd>Web toy, best on a laptop</dd>
+            <dt>Built with</dt><dd>Three.js, Web Audio API</dd>
+            <dt>Status</dt><dd>Live</dd>
+          </dl>
+          <p class="actions">
+            <a class="button" href="lightshow/">Use it <span aria-hidden="true">&raquo;</span></a>
+            <a href="https://github.com/austintwolff/portfolio-website/tree/main/lightshow">Source code</a>
+            <span class="note">Bring an audio file.</span>
+          </p>
+        </article>
 
-                <!-- Project 2: Active Listener Copilot -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <span class="project-icon">🎤</span>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Active Listener Copilot</h3>
-                        <p class="project-description">
-                            A privacy-focused web app that helps you stay engaged in meetings by providing
-                            real-time AI-powered insights, topic tracking, and suggested follow-up questions.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">Web Speech API</span>
-                            <span class="tech-tag">OpenAI API</span>
-                        </div>
-                        <div class="project-features">
-                            <ul>
-                                <li>Real-time conversation transcription</li>
-                                <li>AI-powered topic analysis</li>
-                                <li>Privacy-first (no data storage)</li>
-                                <li>Cost-optimized token usage</li>
-                            </ul>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://austintwolff.github.io/active-listener-copilot/" class="btn btn-small btn-primary" target="_blank">View Demo</a>
-                            <a href="https://github.com/austintwolff/active-listener-copilot" class="btn btn-small btn-secondary" target="_blank">GitHub</a>
-                        </div>
-                    </div>
-                </div>
+        <article class="project" id="melodic-mix">
+          <figure class="thumb">
+            <a href="images/shots/melodic-mix.jpg"><img src="images/shots/melodic-mix.jpg" alt="Ten coloured circles, each labelled with a part such as kick, pad or lead" width="900" height="562" loading="lazy"></a>
+            <figcaption>Six of the ten parts switched on.</figcaption>
+          </figure>
+          <h3><a href="https://austintwolff.github.io/melodic-mix/">Melodic Mix</a></h3>
+          <p>
+            A melodic house mixer. Ten characters each carry one synthesized part; switch any of them
+            on and they stay in key and in time, so every combination sounds like a track.
+          </p>
+          <dl class="facts">
+            <dt>Kind</dt><dd>Web toy</dd>
+            <dt>Built with</dt><dd>Web Audio API, Canvas, no libraries</dd>
+            <dt>Status</dt><dd>Live</dd>
+          </dl>
+          <p class="actions">
+            <a class="button" href="https://austintwolff.github.io/melodic-mix/">Use it <span aria-hidden="true">&raquo;</span></a>
+            <a href="https://github.com/austintwolff/melodic-mix">Source code</a>
+            <span class="note">Sound on.</span>
+          </p>
+        </article>
 
-                <!-- Project 3: Spotify AI Playlist Generator -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <span class="project-icon">🎵</span>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Spotify AI Playlist Generator</h3>
-                        <p class="project-description">
-                            An intelligent web app that creates harmonically-mixed Spotify playlists with AI-generated artwork.
-                            Uses the Camelot Wheel for smooth transitions and DALL-E for unique album art in various artistic styles.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">Flask</span>
-                            <span class="tech-tag">Spotify API</span>
-                            <span class="tech-tag">OpenAI</span>
-                        </div>
-                        <div class="project-features">
-                            <ul>
-                                <li>Harmonic mixing using Camelot Wheel</li>
-                                <li>AI-generated album art (DALL-E)</li>
-                                <li>Customizable audio parameters</li>
-                                <li>Automatic Spotify playlist creation</li>
-                            </ul>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://austintwolff.github.io/spotify-playlist-generator-web/" class="btn btn-small btn-primary" target="_blank">Launch App</a>
-                            <a href="https://github.com/austintwolff/spotify-playlist-generator-web" class="btn btn-small btn-secondary" target="_blank">GitHub</a>
-                        </div>
-                        <p style="font-size: 0.75rem; color: #9ca3af; margin-top: 10px; font-style: italic;">
-                            * Requires one-time Spotify API setup (see README)
-                        </p>
-                    </div>
-                </div>
+        <article class="project" id="counter-strike">
+          <figure class="thumb">
+            <a href="images/shots/counter-strike.jpg"><img src="images/shots/counter-strike.jpg" alt="A pixel-art tabby cat standing on a kitchen counter" width="900" height="562" loading="lazy"></a>
+            <figcaption>Nemo, about to start work.</figcaption>
+          </figure>
+          <h3><a href="https://austintwolff.github.io/counter-strike/">Counter Strike</a></h3>
+          <p>
+            A retro browser game. You are Nemo, a tabby cat with thirty seconds to knock everything
+            off the kitchen counter.
+          </p>
+          <dl class="facts">
+            <dt>Kind</dt><dd>Browser game</dd>
+            <dt>Built with</dt><dd>JavaScript, HTML5 Canvas</dd>
+            <dt>Status</dt><dd>Live</dd>
+          </dl>
+          <p class="actions">
+            <a class="button" href="https://austintwolff.github.io/counter-strike/">Play it <span aria-hidden="true">&raquo;</span></a>
+            <a href="https://github.com/austintwolff/counter-strike">Source code</a>
+            <span class="note">Needs a keyboard.</span>
+          </p>
+        </article>
 
-                <!-- Project 4: Counter Strike -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <span class="project-icon">🐱</span>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Counter Strike</h3>
-                        <p class="project-description">
-                            A fun retro-style browser game where you control Nemo the tabby cat as he knocks
-                            objects off a counter. Features include power-ups, high scores, and Atari-esque graphics.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">HTML5 Canvas</span>
-                            <span class="tech-tag">Game Development</span>
-                        </div>
-                        <div class="project-features">
-                            <ul>
-                                <li>Retro Atari-style pixel graphics</li>
-                                <li>ZOOMIES power-up for chaos mode</li>
-                                <li>LocalStorage high score tracking</li>
-                                <li>Dynamic object spawning & physics</li>
-                            </ul>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://austintwolff.github.io/counter-strike/" class="btn btn-small btn-primary" target="_blank">Play Game</a>
-                            <a href="https://github.com/austintwolff/counter-strike" class="btn btn-small btn-secondary" target="_blank">GitHub</a>
-                        </div>
-                    </div>
-                </div>
+        <article class="project" id="active-listener">
+          <figure class="thumb">
+            <a href="images/shots/active-listener.jpg"><img src="images/shots/active-listener.jpg" alt="Active Listener Copilot asking for an API key before it starts" width="900" height="562" loading="lazy"></a>
+            <figcaption>It asks for your key first, and keeps it only in memory.</figcaption>
+          </figure>
+          <h3><a href="https://austintwolff.github.io/active-listener-copilot/">Active Listener Copilot</a></h3>
+          <p>
+            A companion for meetings. It transcribes the conversation in your browser and keeps a
+            running note of the topic, the key points and a few follow-up questions worth asking.
+            Nothing is stored.
+          </p>
+          <dl class="facts">
+            <dt>Kind</dt><dd>Web app</dd>
+            <dt>Built with</dt><dd>JavaScript, Web Speech API, OpenAI API</dd>
+            <dt>Status</dt><dd>Live</dd>
+          </dl>
+          <p class="actions">
+            <a class="button" href="https://austintwolff.github.io/active-listener-copilot/">Use it <span aria-hidden="true">&raquo;</span></a>
+            <a href="https://github.com/austintwolff/active-listener-copilot">Source code</a>
+            <span class="note">Needs your own OpenAI key.</span>
+          </p>
+        </article>
 
-                <!-- Project 4: Melodic Mix -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <span class="project-icon">🎹</span>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Melodic Mix</h3>
-                        <p class="project-description">
-                            An Incredibox-style music mixer for melodic house. 10 characters each produce a unique
-                            synthesized sound — click to toggle and build your own Lane 8-inspired track. All audio
-                            generated in-browser with zero dependencies.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Web Audio API</span>
-                            <span class="tech-tag">HTML5 Canvas</span>
-                            <span class="tech-tag">JavaScript</span>
-                        </div>
-                        <div class="project-features">
-                            <ul>
-                                <li>10 synthesized sounds in A minor at 122 BPM</li>
-                                <li>Any combination harmonizes automatically</li>
-                                <li>Dreamy particle & aurora visual effects</li>
-                                <li>Zero dependencies — pure Web Audio synthesis</li>
-                            </ul>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://austintwolff.github.io/melodic-mix/" class="btn btn-small btn-primary" target="_blank">Play Demo</a>
-                            <a href="https://github.com/austintwolff/melodic-mix" class="btn btn-small btn-secondary" target="_blank">GitHub</a>
-                        </div>
-                    </div>
-                </div>
+        <article class="project under-construction" id="farsight">
+          <figure class="thumb">
+            <a href="images/shots/farsight.jpg"><img src="images/shots/farsight.jpg" alt="A globe on a dark green sky with yellow and red dots on the western United States" width="900" height="562" loading="lazy"></a>
+            <figcaption>The globe: yellow for places to go, red for places been.</figcaption>
+          </figure>
+          <h3><a class="new" href="https://austintwolff.github.io/backpacking_app/">Farsight</a></h3>
+          <p class="notice">
+            <b>This project is under construction.</b> It is being built right now, so things move
+            and occasionally break.
+          </p>
+          <p>
+            A place to keep everywhere you want to go and everywhere you have been: a globe of pins,
+            a ranked wishlist, and trip reports written up like old trail journals.
+          </p>
+          <dl class="facts">
+            <dt>Kind</dt><dd>Mobile and web app</dd>
+            <dt>Built with</dt><dd>React Native (Expo), TypeScript, MapLibre</dd>
+            <dt>Status</dt><dd>In progress</dd>
+          </dl>
+          <p class="actions">
+            <a class="button" href="https://austintwolff.github.io/backpacking_app/">Peek at it <span aria-hidden="true">&raquo;</span></a>
+            <a href="https://github.com/austintwolff/backpacking_app">Source code</a>
+          </p>
+        </article>
+      </div>
 
-                <!-- Placeholder for Future Projects -->
-                <div class="project-card project-placeholder-card">
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <span class="project-icon">🚀</span>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">More Projects Coming Soon</h3>
-                        <p class="project-description">
-                            I'm constantly working on new ideas and building innovative solutions.
-                            Check back soon to see what I'm working on next!
-                        </p>
-                    </div>
-                </div>
+      <h2 id="about">Background</h2>
 
-                </div>
-                <button class="project-nav project-nav-right" id="scrollRight">›</button>
-            </div>
-        </div>
-    </section>
+      <h3 id="consulting">Consulting</h3>
+      <p>
+        Wolff is a Technology Strategy Consultant at Deloitte, where he has spent more than three
+        years working with higher education institutions. The work is helping a university
+        streamline its operations, strengthen cybersecurity, modernize infrastructure, and line its
+        technology up behind long-term goals such as AI, research computing and cloud readiness.
+      </p>
+      <p>
+        Much of it comes down to translation: turning technical findings into recommendations that
+        senior leadership can make a decision on. He came to consulting from biochemistry, which he
+        studied at the University of Texas, and brings the same analytical habits to client work.
+      </p>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-content">
-                <p class="contact-description">
-                    Interested in collaborating or have a question about my work?
-                    I'd love to hear from you!
-                </p>
-                <div class="contact-links">
-                    <a href="mailto:austinwolff98@gmail.com" class="contact-link">
-                        <span class="contact-icon">📧</span>
-                        <span>Email Me</span>
-                    </a>
-                    <a href="https://github.com/austintwolff" class="contact-link" target="_blank">
-                        <span class="contact-icon">💻</span>
-                        <span>GitHub</span>
-                    </a>
-                    <a href="https://www.linkedin.com/in/awolff98/" class="contact-link" target="_blank">
-                        <span class="contact-icon">💼</span>
-                        <span>LinkedIn</span>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
+      <h3 id="building">Building</h3>
+      <p>
+        Outside of work he writes software as a creative outlet, and as a way to learn a new
+        technology by making something real with it. Most of what is on this page started as a
+        question about what a tool could do: speech recognition in a browser, sound synthesized
+        from nothing, a language model watching a meeting.
+      </p>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 Austin Wolff. All rights reserved.</p>
-            <p class="footer-note">Built with HTML, CSS, and JavaScript. Hosted on GitHub Pages.</p>
-        </div>
+      <h2 id="highlights">Career highlights</h2>
+      <ul>
+        <li>Technology Strategy Consultant at Deloitte for more than three years, serving higher education.</li>
+        <li>Carried out IT landscape assessments for large colleges and universities, covering AI readiness, data centers, on-premises storage, cloud migration, research computing and cybersecurity.</li>
+        <li>Turns technical findings into strategic recommendations for senior university leadership.</li>
+        <li>Designs, builds and ships his own software: a cross-platform mobile app on React Native and Supabase, and several web apps.</li>
+        <li>Studied biochemistry at the University of Texas.</li>
+      </ul>
+      <p class="download">
+        <a class="pdf" href="Austin-Wolff-Resume.pdf" download>Download the full résumé</a>
+        <span class="note">(PDF)</span>
+      </p>
+
+      <h2 id="contact">Contact</h2>
+      <ul class="plain">
+        <li><b>Email</b> <a href="mailto:austinwolff98@gmail.com">austinwolff98@gmail.com</a></li>
+        <li><b>LinkedIn</b> <a href="https://www.linkedin.com/in/awolff98/">linkedin.com/in/awolff98</a></li>
+        <li><b>GitHub</b> <a href="https://github.com/austintwolff">github.com/austintwolff</a></li>
+      </ul>
+
+      <div id="catlinks">
+        <a href="#top">Categories</a>:
+        <span>Technology strategy consultants</span> |
+        <span>People who build things</span> |
+        <span>Biochemists by training</span> |
+        <span>Backpackers</span>
+      </div>
+    </main>
+
+    <footer id="footer">
+      <p>This page was last modified on 7 December 2026.</p>
+      <p>
+        Wolffpedia is one person's portfolio, laid out as a tribute to the web of the early 2000s.
+        It is not affiliated with any encyclopedia.
+      </p>
     </footer>
+  </div>
+</div>
 
-    <script src="script.js"></script>
+<script src="site.js"></script>
 </body>
 </html>
