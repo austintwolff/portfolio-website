@@ -158,6 +158,8 @@ html:not(.js) .shelf-arrow { display: none; }
 
 .project h3 { margin: 0 0 .3rem; font: normal 1.45rem/1.25 var(--sans); }
 .project p, .project ul { max-width: 36rem; }
+/* With no picture beside it, the text can use the room. */
+.project.pending p, .project.pending ul { max-width: 44rem; }
 
 .facts { display: grid; grid-template-columns: max-content 1fr; gap: .15rem .9rem; margin: .7rem 0 .9rem; font-size: .9rem; }
 .facts dt { font-weight: bold; }
@@ -167,7 +169,7 @@ html:not(.js) .shelf-arrow { display: none; }
 .button, .button:visited { display: inline-block; padding: .42rem 1.15rem; color: #000; font-weight: bold; font-size: .98rem; }
 .button:hover { text-decoration: none; background: linear-gradient(#ffffff, #e8e8e8); }
 
-.notice { padding: .45rem .7rem; border: 1px solid #c9a400; border-left: 10px solid #f2c200; background: var(--notice); font-size: .9rem; }
+.notice { overflow: hidden; padding: .45rem .7rem; border: 1px solid #c9a400; border-left: 10px solid #f2c200; background: var(--notice); font-size: .9rem; }
 
 /* A picture in a frame with a caption under it, the way wikis have always shown them. */
 .thumb { float: right; width: 19rem; margin: .15rem 0 .8rem 1.4rem; padding: 3px; border: 1px solid var(--rule-soft); background: var(--box); }
