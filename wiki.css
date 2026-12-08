@@ -134,10 +134,10 @@ ul.plain b { display: inline-block; min-width: 5.2rem; }
 .shelf-icons a.under-construction { color: var(--red-link); }
 .shelf-icons a.under-construction img { filter: grayscale(1); opacity: .5; }
 .shelf-icons a.under-construction[aria-current="true"] img { filter: grayscale(.45); opacity: .95; box-shadow: 0 0 0 2px var(--paper), 0 0 0 4px #b58a00, 0 3px 8px rgba(0, 0, 0, .3); }
-/* Built, but not yet somewhere a visitor can open it. */
+/* A small label under an icon: what kind of thing it is, or why it cannot be opened. */
+.shelf-icons em { margin-top: .25rem; padding: 0 .35rem; font: normal .64rem/1.5 var(--sans); letter-spacing: .03em; text-transform: uppercase; color: var(--ink-soft); background: var(--box); border: 1px solid var(--rule-soft); }
 .shelf-icons a.pending { color: var(--ink-soft); }
-.shelf-icons a.pending em { color: var(--ink-soft); background: var(--box); border-color: var(--rule-soft); }
-.shelf-icons em { margin-top: .2rem; padding: 0 .3rem; font: normal .64rem/1.5 var(--sans); letter-spacing: .03em; text-transform: uppercase; color: #3d3200; background: repeating-linear-gradient(-45deg, #ffd84a 0 6px, #f2c200 6px 12px); border: 1px solid #b58a00; }
+.shelf-icons a.under-construction em { color: #3d3200; background: repeating-linear-gradient(-45deg, #ffd84a 0 6px, #f2c200 6px 12px); border-color: #b58a00; }
 
 /* Buttons the way a 2000s browser drew them. */
 .shelf-arrow, .button { color: #000; background: linear-gradient(#fefefe, #dcdcdc); border: 1px solid; border-color: #ffffff #808080 #808080 #ffffff; box-shadow: 0 0 0 1px #8f8f8f; cursor: pointer; }
