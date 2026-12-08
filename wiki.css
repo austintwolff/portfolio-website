@@ -171,6 +171,7 @@ html:not(.js) .shelf-arrow { display: none; }
 .facts { display: grid; grid-template-columns: max-content 1fr; gap: .15rem .9rem; margin: .7rem 0 .9rem; font-size: .9rem; }
 .facts dt { font-weight: bold; }
 .facts dd { margin: 0; }
+.facts.wide { gap: .45rem 1.2rem; font-size: inherit; }
 
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin: 0; }
 .button, .button:visited { display: inline-block; padding: .42rem 1.15rem; color: #000; font-weight: bold; font-size: .98rem; }
@@ -225,6 +226,8 @@ a.pdf { padding-left: 1.5rem; font-weight: bold; background: url("data:image/svg
   .thumb, .thumb.portrait { float: none; width: 100%; max-width: 22rem; margin: 0 auto .9rem; }
   .thumb.portrait { max-width: 11rem; }
   .project h3 { font-size: 1.3rem; }
+  .facts.wide { grid-template-columns: 1fr; gap: 0; }
+  .facts.wide dd { margin-bottom: .6rem; }
   .button { padding: .6rem 1.3rem; }
 }
 
