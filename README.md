@@ -1,7 +1,7 @@
 # Austin Wolff's portfolio
 
-What Austin Wolff has built, a short background, career highlights and how to
-reach him. It is laid out like a wiki article from the early 2000s.
+A landing page for what Austin Wolff has built, with a short introduction, his
+education and how to reach him. It is laid out like a wiki article from the early 2000s.
 
 Live at <https://austintwolff.github.io/portfolio-website/>.
 
@@ -14,7 +14,7 @@ serves the repository root as it is.
 | --- | --- |
 | `index.html` | The whole page, including every project's description |
 | `wiki.css` | The look |
-| `site.js` | The project shelf (arrows, icons, keyboard, swipe) and the contents toggle |
+| `site.js` | The project shelf (arrows, icons, keyboard, swipe) |
 | `images/icons/` | One square icon per project |
 | `images/shots/` | One preview picture per project |
 | `lightshow/` | Hyperdrama Rig, one of the projects, served from this site |

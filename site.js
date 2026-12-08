@@ -76,13 +76,4 @@
   const linked = indexOfHash();
   select(linked < 0 ? 0 : linked, true);
   if (linked >= 0) document.getElementById('built').scrollIntoView();
-
-  // The contents box folds away, as it always has.
-  const toc = document.getElementById('toc');
-  const button = document.getElementById('toc-button');
-  button.addEventListener('click', () => {
-    const collapsed = toc.classList.toggle('collapsed');
-    button.textContent = collapsed ? 'show' : 'hide';
-    button.setAttribute('aria-expanded', String(!collapsed));
-  });
 })();
