@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Austin Wolff - Wolffpedia, the free portfolio</title>
+<title>Austin Wolff - Portfolio</title>
 <meta name="description" content="Austin Wolff is a technology strategy consultant who designs and ships his own software. His projects, background, résumé and contact details.">
 <meta property="og:title" content="Austin Wolff">
 <meta property="og:description" content="Technology strategy consultant and builder of software. Projects, background, résumé and contact.">
@@ -21,16 +21,15 @@
 
   <aside id="sidebar" aria-label="Site navigation">
     <a id="logo" href="#top" title="Back to the top">
-      <img src="images/headshot.jpg" alt="Austin Wolff" width="132" height="132">
-      <span class="wordmark">Wolffpedia</span>
-      <span class="tagline">The Free Portfolio</span>
+      <img src="images/headshot.jpg" alt="" width="132" height="132">
+      <span class="wordmark">Austin Wolff</span>
     </a>
 
     <nav class="portlet" aria-labelledby="p-navigation">
       <h2 id="p-navigation">navigation</h2>
       <ul>
         <li><a href="#top">Main page</a></li>
-        <li><a href="#built">Things he has built</a></li>
+        <li><a href="#built">Things I've built</a></li>
         <li><a href="#about">Background</a></li>
         <li><a href="#highlights">Career highlights</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -40,11 +39,12 @@
     <nav class="portlet" aria-labelledby="p-projects">
       <h2 id="p-projects">projects</h2>
       <ul>
+        <li><a href="#breakfast-ball">Breakfast Ball</a></li>
         <li><a href="#momentum">Momentum</a></li>
+        <li><a href="#dream-shot">Dream Shot</a></li>
         <li><a href="#hyperdrama-rig">Hyperdrama Rig</a></li>
-        <li><a href="#melodic-mix">Melodic Mix</a></li>
-        <li><a href="#counter-strike">Counter Strike</a></li>
-        <li><a href="#active-listener">Active Listener Copilot</a></li>
+        <li><a href="#livability">Livability Dashboard</a></li>
+        <li><a href="#health">Health Repository</a></li>
         <li><a class="new" href="#farsight" title="Under construction">Farsight</a></li>
       </ul>
     </nav>
@@ -63,7 +63,7 @@
   <div id="column">
     <div id="topbar">
       <ul id="tabs">
-        <li class="selected"><a href="#top" aria-current="page">article</a></li>
+        <li class="selected"><a href="#top" aria-current="page">portfolio</a></li>
         <li><a href="#built">projects</a></li>
         <li><a href="#about">background</a></li>
         <li><a href="#highlights">résumé</a></li>
@@ -78,32 +78,32 @@
       <header class="titlebar" id="top">
         <img class="title-portrait" src="images/headshot.jpg" alt="" width="64" height="64">
         <div>
-          <h1>Austin Wolff</h1>
-          <p id="siteSub">From Wolffpedia, the free portfolio</p>
+          <h1>My portfolio</h1>
+          <p id="siteSub">Austin Wolff</p>
         </div>
       </header>
 
       <table class="infobox">
-        <caption>Austin Wolff</caption>
+        <caption>At a glance</caption>
         <tbody>
           <tr><th scope="row">Occupation</th><td>Technology strategy consultant</td></tr>
           <tr><th scope="row">Employer</th><td>Deloitte</td></tr>
           <tr><th scope="row">Clients</th><td>Colleges and universities</td></tr>
           <tr><th scope="row">Education</th><td>Biochemistry, University&nbsp;of&nbsp;Texas</td></tr>
           <tr><th scope="row">Builds with</th><td>TypeScript, React Native, Python, JavaScript</td></tr>
-          <tr><th scope="row">Notable work</th><td><a href="#momentum"><i>Momentum</i></a></td></tr>
-          <tr><th scope="row">Reach him</th><td><a href="mailto:austinwolff98@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/awolff98/">LinkedIn</a> · <a href="https://github.com/austintwolff">GitHub</a></td></tr>
+          <tr><th scope="row">Notable work</th><td><a href="#breakfast-ball"><i>Breakfast Ball</i></a>, <a href="#momentum"><i>Momentum</i></a></td></tr>
+          <tr><th scope="row">Reach me</th><td><a href="mailto:austinwolff98@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/awolff98/">LinkedIn</a> · <a href="https://github.com/austintwolff">GitHub</a></td></tr>
         </tbody>
       </table>
 
       <p class="lead">
-        <b>Austin Wolff</b> is a technology strategy consultant at Deloitte and a builder of software.
-        In his day job he assesses and plans technology for large colleges and universities. On his own
-        time he designs and ships apps: a mobile workout tracker, several things that run in a browser
-        tab, and whatever he is curious about next.
+        I'm <b>Austin Wolff</b>, a technology strategy consultant at Deloitte, and I build software.
+        In my day job I assess and plan technology for large colleges and universities. On my own
+        time I design and ship apps: a daily golf game, a workout tracker, a flight and photography
+        simulator, and whatever I get curious about next.
       </p>
       <p>
-        This page collects that work, a short account of his career, and the ways to reach him.
+        This page collects that work, a short account of my career, and the ways to reach me.
       </p>
 
       <nav id="toc" aria-labelledby="toc-title">
@@ -112,7 +112,7 @@
           <span class="toc-toggle">[<button type="button" id="toc-button" aria-expanded="true" aria-controls="toc-list">hide</button>]</span>
         </div>
         <ol id="toc-list">
-          <li><a href="#built">Things he has built</a></li>
+          <li><a href="#built">Things I've built</a></li>
           <li><a href="#about">Background</a>
             <ol>
               <li><a href="#consulting">Consulting</a></li>
@@ -124,20 +124,20 @@
         </ol>
       </nav>
 
-      <h2 id="built">Things he has built</h2>
+      <h2 id="built">Things I've built</h2>
       <p>
-        Six projects. Pick one with the arrows or by its icon, then open it. The grey one is still
-        being built.
+        Pick one with the arrows or by its icon, then open it. The grey one is still being built.
       </p>
 
       <section class="shelf" aria-label="Projects">
         <button type="button" class="shelf-arrow" id="shelf-prev" aria-label="Previous project">&#9664;</button>
         <ul class="shelf-icons" id="shelf-icons">
+          <li><a href="#breakfast-ball" data-project="breakfast-ball"><img src="images/icons/breakfast-ball.png" alt="" width="72" height="72"><span>Breakfast Ball</span></a></li>
           <li><a href="#momentum" data-project="momentum"><img src="images/icons/momentum.png" alt="" width="72" height="72"><span>Momentum</span></a></li>
+          <li><a href="#dream-shot" data-project="dream-shot" class="pending"><img src="images/icons/dream-shot.svg" alt="" width="72" height="72"><span>Dream Shot</span><em>link coming</em></a></li>
           <li><a href="#hyperdrama-rig" data-project="hyperdrama-rig"><img src="images/icons/hyperdrama-rig.svg" alt="" width="72" height="72"><span>Hyperdrama Rig</span></a></li>
-          <li><a href="#melodic-mix" data-project="melodic-mix"><img src="images/icons/melodic-mix.svg" alt="" width="72" height="72"><span>Melodic Mix</span></a></li>
-          <li><a href="#counter-strike" data-project="counter-strike"><img src="images/icons/counter-strike.svg" alt="" width="72" height="72"><span>Counter Strike</span></a></li>
-          <li><a href="#active-listener" data-project="active-listener"><img src="images/icons/active-listener.svg" alt="" width="72" height="72"><span>Active Listener</span></a></li>
+          <li><a href="#livability" data-project="livability" class="pending"><img src="images/icons/livability.svg" alt="" width="72" height="72"><span>Livability Dashboard</span><em>link coming</em></a></li>
+          <li><a href="#health" data-project="health" class="pending"><img src="images/icons/health.svg" alt="" width="72" height="72"><span>Health Repository</span><em>link coming</em></a></li>
           <li><a href="#farsight" data-project="farsight" class="under-construction"><img src="images/icons/farsight.png" alt="" width="72" height="72"><span>Farsight</span><em>under construction</em></a></li>
         </ul>
         <button type="button" class="shelf-arrow" id="shelf-next" aria-label="Next project">&#9654;</button>
@@ -149,6 +149,27 @@
           <span id="feature-count" aria-live="polite"></span>
         </div>
 
+        <article class="project" id="breakfast-ball">
+          <figure class="thumb">
+            <a href="images/shots/breakfast-ball.jpg"><img src="images/shots/breakfast-ball.jpg" alt="A golf hole seen from above: a green on a peninsula, a river and trees" width="900" height="472"></a>
+            <figcaption>Three holes a day, on real courses.</figcaption>
+          </figure>
+          <h3><a href="https://breakfast-ball.pages.dev/">Breakfast Ball</a></h3>
+          <p>
+            A daily golf game. Everyone gets the same three holes on a real course each day, and the
+            fewest strokes wins the group chat.
+          </p>
+          <dl class="facts">
+            <dt>Kind</dt><dd>Web game, made for phones</dd>
+            <dt>Built with</dt><dd>JavaScript, HTML5 Canvas, Web Audio</dd>
+            <dt>Status</dt><dd>Live</dd>
+          </dl>
+          <p class="actions">
+            <a class="button" href="https://breakfast-ball.pages.dev/">Play it <span aria-hidden="true">&raquo;</span></a>
+            <span class="note">Best on a phone.</span>
+          </p>
+        </article>
+
         <article class="project" id="momentum">
           <figure class="thumb portrait">
             <a href="images/shots/momentum.jpg"><img src="images/shots/momentum.jpg" alt="Momentum's sign-in screen on a phone" width="390" height="844" loading="lazy"></a>
@@ -158,7 +179,6 @@
           <p>
             A workout tracker that turns training into a score. It logs every set, flags personal
             records as they happen, and tracks progression, training load and consistency over time.
-            Formerly <i>Rep Logic</i>.
           </p>
           <dl class="facts">
             <dt>Kind</dt><dd>Mobile app, also on the web</dd>
@@ -170,6 +190,17 @@
             <a href="https://github.com/austintwolff/momentum">Source code</a>
             <span class="note">Needs a free account.</span>
           </p>
+        </article>
+
+        <article class="project pending" id="dream-shot">
+          <h3>Dream Shot</h3>
+          <p>
+            A flight simulator and a photography simulator in one.
+          </p>
+          <dl class="facts">
+            <dt>Kind</dt><dd>Simulator</dd>
+            <dt>Status</dt><dd>Built. A public link is on the way.</dd>
+          </dl>
         </article>
 
         <article class="project" id="hyperdrama-rig">
@@ -195,71 +226,26 @@
           </p>
         </article>
 
-        <article class="project" id="melodic-mix">
-          <figure class="thumb">
-            <a href="images/shots/melodic-mix.jpg"><img src="images/shots/melodic-mix.jpg" alt="Ten coloured circles, each labelled with a part such as kick, pad or lead" width="900" height="562" loading="lazy"></a>
-            <figcaption>Six of the ten parts switched on.</figcaption>
-          </figure>
-          <h3><a href="https://austintwolff.github.io/melodic-mix/">Melodic Mix</a></h3>
+        <article class="project pending" id="livability">
+          <h3>Livability Dashboard</h3>
           <p>
-            A melodic house mixer. Ten characters each carry one synthesized part; switch any of them
-            on and they stay in key and in time, so every combination sounds like a track.
+            A dashboard for weighing up San Francisco neighbourhoods when looking for an apartment.
           </p>
           <dl class="facts">
-            <dt>Kind</dt><dd>Web toy</dd>
-            <dt>Built with</dt><dd>Web Audio API, Canvas, no libraries</dd>
-            <dt>Status</dt><dd>Live</dd>
+            <dt>Kind</dt><dd>Dashboard</dd>
+            <dt>Status</dt><dd>Built. A public link is on the way.</dd>
           </dl>
-          <p class="actions">
-            <a class="button" href="https://austintwolff.github.io/melodic-mix/">Use it <span aria-hidden="true">&raquo;</span></a>
-            <a href="https://github.com/austintwolff/melodic-mix">Source code</a>
-            <span class="note">Sound on.</span>
-          </p>
         </article>
 
-        <article class="project" id="counter-strike">
-          <figure class="thumb">
-            <a href="images/shots/counter-strike.jpg"><img src="images/shots/counter-strike.jpg" alt="A pixel-art tabby cat standing on a kitchen counter" width="900" height="562" loading="lazy"></a>
-            <figcaption>Nemo, about to start work.</figcaption>
-          </figure>
-          <h3><a href="https://austintwolff.github.io/counter-strike/">Counter Strike</a></h3>
+        <article class="project pending" id="health">
+          <h3>Health Repository</h3>
           <p>
-            A retro browser game. You are Nemo, a tabby cat with thirty seconds to knock everything
-            off the kitchen counter.
+            A personal health repository, built with Claude.
           </p>
           <dl class="facts">
-            <dt>Kind</dt><dd>Browser game</dd>
-            <dt>Built with</dt><dd>JavaScript, HTML5 Canvas</dd>
-            <dt>Status</dt><dd>Live</dd>
+            <dt>Kind</dt><dd>Personal tool</dd>
+            <dt>Status</dt><dd>Built. A public link is on the way.</dd>
           </dl>
-          <p class="actions">
-            <a class="button" href="https://austintwolff.github.io/counter-strike/">Play it <span aria-hidden="true">&raquo;</span></a>
-            <a href="https://github.com/austintwolff/counter-strike">Source code</a>
-            <span class="note">Needs a keyboard.</span>
-          </p>
-        </article>
-
-        <article class="project" id="active-listener">
-          <figure class="thumb">
-            <a href="images/shots/active-listener.jpg"><img src="images/shots/active-listener.jpg" alt="Active Listener Copilot asking for an API key before it starts" width="900" height="562" loading="lazy"></a>
-            <figcaption>It asks for your key first, and keeps it only in memory.</figcaption>
-          </figure>
-          <h3><a href="https://austintwolff.github.io/active-listener-copilot/">Active Listener Copilot</a></h3>
-          <p>
-            A companion for meetings. It transcribes the conversation in your browser and keeps a
-            running note of the topic, the key points and a few follow-up questions worth asking.
-            Nothing is stored.
-          </p>
-          <dl class="facts">
-            <dt>Kind</dt><dd>Web app</dd>
-            <dt>Built with</dt><dd>JavaScript, Web Speech API, OpenAI API</dd>
-            <dt>Status</dt><dd>Live</dd>
-          </dl>
-          <p class="actions">
-            <a class="button" href="https://austintwolff.github.io/active-listener-copilot/">Use it <span aria-hidden="true">&raquo;</span></a>
-            <a href="https://github.com/austintwolff/active-listener-copilot">Source code</a>
-            <span class="note">Needs your own OpenAI key.</span>
-          </p>
         </article>
 
         <article class="project under-construction" id="farsight">
@@ -292,31 +278,30 @@
 
       <h3 id="consulting">Consulting</h3>
       <p>
-        Wolff is a Technology Strategy Consultant at Deloitte, where he has spent more than three
-        years working with higher education institutions. The work is helping a university
-        streamline its operations, strengthen cybersecurity, modernize infrastructure, and line its
-        technology up behind long-term goals such as AI, research computing and cloud readiness.
+        I'm a Technology Strategy Consultant at Deloitte, where I have spent more than three years
+        working with higher education institutions. The work is helping a university streamline its
+        operations, strengthen cybersecurity, modernize infrastructure, and line its technology up
+        behind long-term goals such as AI, research computing and cloud readiness.
       </p>
       <p>
         Much of it comes down to translation: turning technical findings into recommendations that
-        senior leadership can make a decision on. He came to consulting from biochemistry, which he
-        studied at the University of Texas, and brings the same analytical habits to client work.
+        senior leadership can make a decision on. I came to consulting from biochemistry, which I
+        studied at the University of Texas, and I bring the same analytical habits to client work.
       </p>
 
       <h3 id="building">Building</h3>
       <p>
-        Outside of work he writes software as a creative outlet, and as a way to learn a new
+        Outside of work I write software as a creative outlet, and as a way to learn a new
         technology by making something real with it. Most of what is on this page started as a
-        question about what a tool could do: speech recognition in a browser, sound synthesized
-        from nothing, a language model watching a meeting.
+        question about what a tool could do.
       </p>
 
       <h2 id="highlights">Career highlights</h2>
       <ul>
         <li>Technology Strategy Consultant at Deloitte for more than three years, serving higher education.</li>
         <li>Carried out IT landscape assessments for large colleges and universities, covering AI readiness, data centers, on-premises storage, cloud migration, research computing and cybersecurity.</li>
-        <li>Turns technical findings into strategic recommendations for senior university leadership.</li>
-        <li>Designs, builds and ships his own software: a cross-platform mobile app on React Native and Supabase, and several web apps.</li>
+        <li>Turn technical findings into strategic recommendations for senior university leadership.</li>
+        <li>Design, build and ship my own software, on the web and on phones.</li>
         <li>Studied biochemistry at the University of Texas.</li>
       </ul>
       <p class="download">
@@ -341,11 +326,8 @@
     </main>
 
     <footer id="footer">
-      <p>This page was last modified on 7 December 2026.</p>
-      <p>
-        Wolffpedia is one person's portfolio, laid out as a tribute to the web of the early 2000s.
-        It is not affiliated with any encyclopedia.
-      </p>
+      <p>This page was last modified on 8 December 2026.</p>
+      <p>Laid out as a tribute to the web of the early 2000s.</p>
     </footer>
   </div>
 </div>

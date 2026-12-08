@@ -1,6 +1,6 @@
-# Wolffpedia
+# Austin Wolff's portfolio
 
-Austin Wolff's portfolio: what he has built, a short background, career highlights and how to
+What Austin Wolff has built, a short background, career highlights and how to
 reach him. It is laid out like a wiki article from the early 2000s.
 
 Live at <https://austintwolff.github.io/portfolio-website/>.
@@ -29,7 +29,8 @@ Without JavaScript the page still works: every project is listed one after anoth
 4. Add it to the sidebar's projects list.
 
 For something unfinished, add the class `under-construction` to both the icon link and the
-article. The icon turns grey and gets a hazard label.
+article. The icon turns grey and gets a hazard label. For something finished that has no public
+link yet, use the class `pending` and leave out the button.
 
 ## The résumé
 
