@@ -40,7 +40,7 @@
       <ul>
         <li><a href="#breakfast-ball">Breakfast Ball</a></li>
         <li><a href="#momentum">Momentum</a></li>
-        <li><a href="#dream-shot">Dream Shot</a></li>
+        <li><a href="#dreamshot">DreamShot</a></li>
         <li><a href="#hyperdrama-rig">Hyperdrama Rig</a></li>
         <li><a href="#fogline">Fogline</a></li>
         <li><a href="#health">Health Knowledge Base</a></li>
@@ -125,7 +125,7 @@
         <ul class="shelf-icons" id="shelf-icons">
           <li><a href="#breakfast-ball" data-project="breakfast-ball"><img src="images/icons/breakfast-ball.png" alt="" width="72" height="72"><span>Breakfast Ball</span></a></li>
           <li><a href="#momentum" data-project="momentum"><img src="images/icons/momentum.png" alt="" width="72" height="72"><span>Momentum</span></a></li>
-          <li><a href="#dream-shot" data-project="dream-shot" class="pending"><img src="images/icons/dream-shot.svg" alt="" width="72" height="72"><span>Dream Shot</span><em>link coming</em></a></li>
+          <li><a href="#dreamshot" data-project="dreamshot"><img src="images/icons/dreamshot.png" alt="" width="72" height="72"><span>DreamShot</span></a></li>
           <li><a href="#hyperdrama-rig" data-project="hyperdrama-rig"><img src="images/icons/hyperdrama-rig.svg" alt="" width="72" height="72"><span>Hyperdrama Rig</span></a></li>
           <li><a href="#fogline" data-project="fogline"><img src="images/icons/fogline.png" alt="" width="72" height="72"><span>Fogline</span></a></li>
           <li><a href="#health" data-project="health" class="pending"><img src="images/icons/health.svg" alt="" width="72" height="72"><span>Health KB</span><em>private</em></a></li>
@@ -184,19 +184,27 @@
           </p>
         </article>
 
-        <article class="project pending" id="dream-shot">
-          <h3>Dream Shot</h3>
+        <article class="project" id="dreamshot">
+          <figure class="thumb">
+            <a href="images/shots/dreamshot.jpg"><img src="images/shots/dreamshot.jpg" alt="A dark red propeller aircraft banking over a rocky ridge, with snowfields and cloud beyond" width="900" height="506" loading="lazy"></a>
+            <figcaption>The Spitfire over Sahale Arm, in the North Cascades.</figcaption>
+          </figure>
+          <h3><a href="https://austintwolff.github.io/dreamshot/">DreamShot</a></h3>
           <p>
-            A flight simulator and 3D terrain explorer that runs in a browser. It builds a to-scale
-            world of anywhere on Earth from real elevation data, satellite imagery and
-            OpenStreetMap. You fly it with a physics-based flight model and an Xbox controller, then
-            switch to a photography mode that makes AI-enhanced prints of what you find.
+            A 3D terrain explorer and flight simulator that runs in the browser. It can build a
+            to-scale world of anywhere on Earth from public elevation data, satellite imagery and
+            OpenStreetMap. You can walk it, fly four aircraft over it and take photographs.
           </p>
           <dl class="facts">
-            <dt>Kind</dt><dd>Simulator, in the browser</dd>
-            <dt>Built with</dt><dd>Three.js, custom shaders, Claude Code</dd>
-            <dt>Status</dt><dd>Built. A public link is on the way.</dd>
+            <dt>Kind</dt><dd>Simulator, best on a laptop</dd>
+            <dt>Built with</dt><dd>Three.js, custom GLSL shaders, JavaScript, Web Audio, Claude Code</dd>
+            <dt>Status</dt><dd>Live, as a demo copy</dd>
           </dl>
+          <p class="actions">
+            <a class="button" href="https://austintwolff.github.io/dreamshot/">Fly it <span aria-hidden="true">&raquo;</span></a>
+            <a href="https://github.com/austintwolff/dreamshot">Source code</a>
+            <span class="note">The first load is about 30 MB. Click Explore, then press F to fly.</span>
+          </p>
         </article>
 
         <article class="project" id="hyperdrama-rig">
