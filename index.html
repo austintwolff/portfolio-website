@@ -44,7 +44,7 @@
         <li><a href="#momentum">Momentum</a></li>
         <li><a href="#dream-shot">Dream Shot</a></li>
         <li><a href="#hyperdrama-rig">Hyperdrama Rig</a></li>
-        <li><a href="#livability">Livability Dashboard</a></li>
+        <li><a href="#fogline">Fogline</a></li>
         <li><a href="#health">Health Knowledge System</a></li>
         <li><a class="new" href="#farsight" title="Under construction">Farsight</a></li>
       </ul>
@@ -142,7 +142,7 @@
           <li><a href="#momentum" data-project="momentum"><img src="images/icons/momentum.png" alt="" width="72" height="72"><span>Momentum</span></a></li>
           <li><a href="#dream-shot" data-project="dream-shot" class="pending"><img src="images/icons/dream-shot.svg" alt="" width="72" height="72"><span>Dream Shot</span><em>link coming</em></a></li>
           <li><a href="#hyperdrama-rig" data-project="hyperdrama-rig"><img src="images/icons/hyperdrama-rig.svg" alt="" width="72" height="72"><span>Hyperdrama Rig</span></a></li>
-          <li><a href="#livability" data-project="livability" class="pending"><img src="images/icons/livability.svg" alt="" width="72" height="72"><span>Livability Dashboard</span><em>link coming</em></a></li>
+          <li><a href="#fogline" data-project="fogline"><img src="images/icons/fogline.png" alt="" width="72" height="72"><span>Fogline</span></a></li>
           <li><a href="#health" data-project="health" class="pending"><img src="images/icons/health.svg" alt="" width="72" height="72"><span>Health Knowledge System</span><em>private</em></a></li>
           <li><a href="#farsight" data-project="farsight" class="under-construction"><img src="images/icons/farsight.png" alt="" width="72" height="72"><span>Farsight</span><em>under construction</em></a></li>
         </ul>
@@ -237,15 +237,28 @@
           </p>
         </article>
 
-        <article class="project pending" id="livability">
-          <h3>Livability Dashboard</h3>
+        <article class="project" id="fogline">
+          <figure class="thumb">
+            <a href="images/shots/fogline.jpg"><img src="images/shots/fogline.jpg" alt="A map of San Francisco with each neighborhood shaded from pale yellow to dark red, beside a panel of sliders" width="900" height="585" loading="lazy"></a>
+            <figcaption>Darker neighborhoods fit the chosen weights better.</figcaption>
+          </figure>
+          <h3><a href="https://austintwolff.github.io/fogline/">Fogline</a></h3>
           <p>
-            A dashboard for weighing up San Francisco neighbourhoods when looking for an apartment.
+            A map of San Francisco that scores each neighborhood on 20 measures, such as sunshine,
+            safety, transit, rent and parks. You set how much each one matters with sliders, and the
+            map and rankings update as you move them. I built it to decide where to look for an
+            apartment.
           </p>
           <dl class="facts">
-            <dt>Kind</dt><dd>Dashboard</dd>
-            <dt>Status</dt><dd>Built. A public link is on the way.</dd>
+            <dt>Kind</dt><dd>Livability dashboard, best on a laptop</dd>
+            <dt>Built with</dt><dd>D3, JavaScript, Python and Shapely for the data</dd>
+            <dt>Status</dt><dd>Live</dd>
           </dl>
+          <p class="actions">
+            <a class="button" href="https://austintwolff.github.io/fogline/">Use it <span aria-hidden="true">&raquo;</span></a>
+            <a href="https://github.com/austintwolff/fogline">Source code</a>
+            <span class="note">A snapshot of public data from October 2026.</span>
+          </p>
         </article>
 
         <article class="project pending" id="health">
