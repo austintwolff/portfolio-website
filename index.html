@@ -19,6 +19,8 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg) radial-gradient(1200px 700px at 78% -8%, #14224a 0%, var(--bg2) 42%, var(--bg) 100%) no-repeat;color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-underline-offset:3px}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--surface-solid);color:var(--ink);padding:8px 14px;border-radius:8px;border:1px solid var(--line);z-index:10}
+.skip:focus{left:12px}
 .wrap{max-width:960px;margin:0 auto;padding:0 24px}
 header.top{display:flex;justify-content:flex-end;align-items:center;padding:22px 0;font-size:14px;border-bottom:1px solid var(--line)}
 header.top .name{font-weight:600;color:var(--ink);text-decoration:none}
@@ -100,6 +102,7 @@ footer .cats{margin-bottom:8px}
 </style>
 </head>
 <body>
+<a class="skip" href="#content">Skip to content</a>
 <div class="wrap">
 
 <header class="top">
@@ -112,6 +115,7 @@ footer .cats{margin-bottom:8px}
   </nav>
 </header>
 
+<main id="content">
 <div class="hero" id="top">
   <img class="photo" alt="Austin Wolff" src="images/headshot.jpg">
   <div class="herotext">
@@ -374,6 +378,8 @@ footer .cats{margin-bottom:8px}
     <a href="Austin-Wolff-Resume.pdf">Resume (PDF)</a>
   </div>
 </section>
+
+</main>
 
 <footer>
   <div>Last updated December 2026.</div>
