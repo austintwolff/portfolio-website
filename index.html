@@ -2,331 +2,389 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Austin Wolff - Portfolio</title>
-<meta name="description" content="Austin Wolff is a technology consultant at Deloitte who advises university executives and builds AI-powered apps. His projects, résumé and contact details.">
-<meta property="og:title" content="Austin Wolff">
-<meta property="og:description" content="Technology consultant at Deloitte and builder of AI-powered apps. Projects, résumé and contact.">
-<meta property="og:type" content="profile">
-<meta property="og:image" content="https://austintwolff.github.io/portfolio-website/images/headshot.jpg">
+<title>Austin Wolff | Technology Consultant and AI Builder</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="wiki.css">
-<!-- Marks the page as scripted before it paints, so only the selected project is shown. -->
-<script>document.documentElement.className = 'js';</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Austin Wolff is a technology consultant at Deloitte who advises university and medical center executives and builds AI agents and prototypes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#07090f; --bg2:#0a0e18; --surface-solid:#0e1422; --ink:#eef1f7; --muted:#97a1b5; --line:#1c2538;
+  --wood:#2a3654; --wood-light:#8fb4ff; --red:#3565e8; --red-hover:#4a78f5; --red-soft:#12224d; --red-ink:#b9cfff;
+  --accent:var(--wood-light); --note-bg:#3a3212; --note-ink:#f1dd88;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg) radial-gradient(1200px 700px at 78% -8%, #14224a 0%, var(--bg2) 42%, var(--bg) 100%) no-repeat;color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--surface-solid);color:var(--ink);padding:8px 14px;border-radius:8px;border:1px solid var(--line);z-index:10}
+.skip:focus{left:12px}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+header.top{display:flex;justify-content:flex-end;align-items:center;padding:22px 0;font-size:14px;border-bottom:1px solid var(--line)}
+header.top .name{font-weight:600;color:var(--ink);text-decoration:none}
+header.top nav a{margin-left:22px;color:var(--muted);text-decoration:none}
+header.top nav a:hover{color:var(--wood-light)}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+.hero{padding:28px 0 56px;border-bottom:1px solid var(--line);display:flex;gap:22px;align-items:flex-start;flex-direction:column}
+.herotext{flex:1;min-width:0}
+.photo{width:96px;height:96px;border-radius:50%;object-fit:cover;border:2px solid #33426a;flex:none}
+.eyebrow{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--wood-light);font-weight:500;margin:0 0 18px}
+.hero h1{font-size:clamp(26px,4.4vw,46px);letter-spacing:-.01em}
+.hero p.lead{font-size:18px;color:#b9c1d1;max-width:40em;margin:22px 0 0}
+.hero p.where{font-size:14px;color:var(--muted);margin:14px 0 0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;border:1px solid var(--wood);background:transparent;transition:background .15s,border-color .15s;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+.btn.primary{background:var(--red);border-color:var(--red);color:#fff}
+.btn.primary:hover{background:var(--red-hover);border-color:var(--red-hover)}
+.btn:hover{border-color:var(--wood-light)}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+section>h2{font-size:30px;margin-bottom:6px}
+section>h2::before{content:"";display:block;width:36px;height:3px;border-radius:2px;background:var(--red);margin-bottom:16px}
+section>p.sub{color:var(--muted);margin:0 0 28px;max-width:42em}
+.cards{display:grid;gap:18px}
+.card{background:var(--surface-solid);border:1px solid var(--line);border-radius:14px;padding:24px 26px;transition:border-color .15s}
+.card:hover{border-color:#3a4a78}
+.card h3{font-size:23px;margin:10px 0 8px}
+.card p{margin:0 0 10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;font-size:12px;font-weight:600;letter-spacing:.03em}
+.tag{padding:3px 10px;border-radius:999px;border:1px solid var(--wood);color:var(--muted)}
+.tag.ai{background:var(--red-soft);border-color:transparent;color:var(--red-ink)}
+.stack{font-size:13.5px;color:var(--muted);margin:0 0 12px}
+.phones{display:flex;justify-content:center;gap:40px;margin:18px 0 18px;padding:26px 10px;border-radius:10px;background:#0a0f1b}
+.phone{width:170px;aspect-ratio:9/19.5;border:2px solid #2a3654;border-radius:26px;background:var(--surface-solid);display:grid;place-items:center;text-align:center;font-size:12px;padding:8px}
+@media (max-width:720px){.phones{gap:12px;padding:16px 6px}.phone{width:30%;border-radius:16px}}
+.diagramwrap{margin:16px 0 16px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.diagram{display:block;width:100%;height:auto}
+.diagram.tall{display:none}
+@media (max-width:720px){.diagram.wide{display:none}.diagram.tall{display:block}}
+.phone.shot{padding:0;overflow:hidden;aspect-ratio:1170/2532}
+.phone.shot img{display:block;width:100%;height:100%;object-fit:cover}
+.clip.wide{aspect-ratio:1920/820;margin-bottom:8px}
+.cap{font-size:13.5px;color:var(--muted);margin:0 0 12px}
+.clip{display:block;width:100%;aspect-ratio:16/9;border-radius:10px;border:1px solid var(--line);background:#000;margin:14px 0 16px}
+ul.pts{margin:6px 0 0;padding-left:18px}
+ul.pts li{margin:0 0 8px}
+.media{aspect-ratio:16/5;border:1px dashed var(--wood);background:#0a0f1b;border-radius:10px;display:grid;place-items:center;color:var(--muted);font-size:13px;margin:14px 0 16px;text-align:center;padding:10px}
+details{border-top:1px solid var(--line);margin-top:14px;padding-top:12px}
+summary{cursor:pointer;font-weight:600;color:var(--accent);font-size:15px}
+details dl{margin:14px 0 0}
+details dt{font-weight:600;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-top:14px}
+details dd{margin:4px 0 0}
+.note{background:var(--note-bg);color:var(--note-ink);border-radius:4px;padding:1px 6px;font-size:.92em}
+.links{display:flex;gap:16px;flex-wrap:wrap;font-weight:500;font-size:15px;margin-top:6px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.small h3{font-size:19px;margin-top:8px}
+.small p{font-size:15px;color:var(--muted)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+#how h2{margin-bottom:24px}
+.three h3{font-size:20px;margin-bottom:8px}
+.three p{margin:0;color:var(--muted);font-size:15.5px}
+ul.plain{list-style:none;padding:0;margin:0}
+ul.plain li{padding:14px 0;border-top:1px solid var(--line)}
+ul.plain li:first-child{border-top:0;padding-top:0}
+.talk{background:var(--surface-solid);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:20px 24px;margin-top:26px}
+.talk h3{font-size:21px;margin-bottom:6px}
+.talk p{margin:0;color:var(--muted)}
+.about p{max-width:44em}
+.contact{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:17px}
+footer{padding:28px 0 48px;font-size:13px;color:var(--muted)}
+footer .cats{margin-bottom:8px}
+@media (max-width:720px){
+  .grid2,.three{grid-template-columns:1fr}
+  header.top{justify-content:center;font-size:13px}
+  header.top nav a{margin:0 7px}
+  .hero{padding:20px 0 40px;gap:18px}
+  .photo{width:80px;height:80px}
+  section{padding:42px 0}
+}
+</style>
 </head>
 <body>
-<a class="skip" href="#content">Jump to content</a>
+<a class="skip" href="#content">Skip to content</a>
+<div class="wrap">
 
-<div id="wrapper">
+<header class="top">
+  <nav>
+    <a href="#work">Projects</a>
+    <a href="#more">More Builds</a>
+    <a href="#consulting">Consulting</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-  <aside id="sidebar" aria-label="Site navigation">
-    <a id="logo" href="#top" title="Back to the top">
-      <img src="images/headshot.jpg" alt="" width="132" height="132">
-      <span class="wordmark">My Portfolio</span>
-    </a>
-
-    <nav class="portlet" aria-labelledby="p-navigation">
-      <h2 id="p-navigation">navigation</h2>
-      <ul>
-        <li><a href="#top">Main page</a></li>
-        <li><a href="#built">Projects</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-
-    <nav class="portlet" aria-labelledby="p-projects">
-      <h2 id="p-projects">projects</h2>
-      <ul>
-        <li><a href="#breakfast-ball">Breakfast Ball</a></li>
-        <li><a href="#momentum">Momentum</a></li>
-        <li><a href="#dreamshot">DreamShot</a></li>
-        <li><a href="#hyperdrama-rig">Hyperdrama Rig</a></li>
-        <li><a href="#fogline">Fogline</a></li>
-        <li><a href="#health">Health Knowledge Base</a></li>
-        <li><a class="new" href="#farsight" title="Under construction">Farsight</a></li>
-      </ul>
-    </nav>
-
-    <nav class="portlet" aria-labelledby="p-toolbox">
-      <h2 id="p-toolbox">toolbox</h2>
-      <ul>
-        <li><a href="Austin-Wolff-Resume.pdf" download>Download résumé</a></li>
-        <li><a href="mailto:austintwolff@icloud.com">Send an email</a></li>
-        <li><a href="https://github.com/austintwolff">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/awolff98/">LinkedIn</a></li>
-      </ul>
-    </nav>
-  </aside>
-
-  <div id="column">
-    <div id="topbar">
-      <ul id="tabs">
-        <li class="selected"><a href="#top" aria-current="page">portfolio</a></li>
-        <li><a href="#built">projects</a></li>
-        <li><a href="#education">education</a></li>
-        <li><a href="#contact">contact</a></li>
-      </ul>
-      <ul id="personal">
-        <li><a href="https://github.com/austintwolff/portfolio-website">view source</a></li>
-      </ul>
-    </div>
-
-    <main id="content">
-      <header class="titlebar" id="top">
-        <img class="title-portrait" src="images/headshot.jpg" alt="" width="64" height="64">
-        <div>
-          <h1>Austin Wolff</h1>
-          <p id="siteSub">My portfolio</p>
-        </div>
-      </header>
-
-      <div class="top">
-      <table class="infobox">
-        <caption>At a glance</caption>
-        <tbody>
-          <tr><th scope="row">Occupation</th><td>Technology consultant</td></tr>
-          <tr><th scope="row">Employer</th><td>Deloitte Consulting</td></tr>
-          <tr><th scope="row">Based in</th><td>Austin, Texas (relocating to San Francisco)</td></tr>
-          <tr><th scope="row">Builds with</th><td>Claude Code, AI and LLM APIs, Python, Supabase, Expo</td></tr>
-          <tr><th scope="row">Résumé</th><td><a href="Austin-Wolff-Resume.pdf" download>Download</a> (PDF)</td></tr>
-          <tr><th scope="row">Reach me</th><td><a href="mailto:austintwolff@icloud.com">Email</a> · <a href="https://www.linkedin.com/in/awolff98/">LinkedIn</a> · <a href="https://github.com/austintwolff">GitHub</a></td></tr>
-        </tbody>
-      </table>
-
-      <div class="intro">
-      <p>
-        I'm currently a technology consultant at Deloitte, and I build AI-assisted software projects
-        on the side. For more than four years, I've advised university executives on technology
-        transformation, AI readiness and shared-services consolidation. Outside client work, I
-        design and build AI-powered apps and prototypes in Claude Code. This portfolio shows some of
-        the things I've created.
-      </p>
-      <p>Here are some highlights from my work at Deloitte:</p>
-      <ul>
-        <li>Led the IT workstream of a consolidation across three California State University campuses, working with the CIO and CEO to design a <b>170-person</b> IT organization and the cutover plan for <b>700+ systems</b>.</li>
-        <li>Wrote the IT stabilization roadmap and AI adoption framework that the CIO adopted as the blueprint for standing up that new organization.</li>
-        <li>Led the IT workstreams of technology and IT landscape assessments at <b>three universities</b>, partnering directly with CIOs and senior leadership to design their roadmaps for the future. At UC Irvine, a review of <b>900+ applications</b> found <b>$2M+</b> in projected annual savings.</li>
-        <li>Diagnosed why a top-10 private research university could not move any of its AI pilots into production, drawing on <b>30+ interviews</b> across the institution, then wrote its roadmap for AI deployment.</li>
-      </ul>
-      <p>
-        Before consulting, I studied biochemistry and worked in clinical research and genomics. I'm
-        still passionate about the life sciences and psychology.
-      </p>
-      </div>
-      </div>
-
-      <h2 id="built">Projects</h2>
-
-      <section class="shelf" aria-label="Projects">
-        <button type="button" class="shelf-arrow" id="shelf-prev" aria-label="Previous project">&#9664;</button>
-        <ul class="shelf-icons" id="shelf-icons">
-          <li><a href="#breakfast-ball" data-project="breakfast-ball"><img src="images/icons/breakfast-ball.png" alt="" width="72" height="72"><span>Breakfast Ball</span><em>mobile</em></a></li>
-          <li><a href="#momentum" data-project="momentum"><img src="images/icons/momentum.png" alt="" width="72" height="72"><span>Momentum</span><em>mobile</em></a></li>
-          <li><a href="#dreamshot" data-project="dreamshot"><img src="images/icons/dreamshot.png" alt="" width="72" height="72"><span>DreamShot</span></a></li>
-          <li><a href="#hyperdrama-rig" data-project="hyperdrama-rig"><img src="images/icons/hyperdrama-rig.svg" alt="" width="72" height="72"><span>Hyperdrama Rig</span></a></li>
-          <li><a href="#fogline" data-project="fogline"><img src="images/icons/fogline.png" alt="" width="72" height="72"><span>Fogline</span></a></li>
-          <li><a href="#health" data-project="health" class="pending"><img src="images/icons/health.svg" alt="" width="72" height="72"><span>Health KB</span><em>private</em></a></li>
-          <li><a href="#farsight" data-project="farsight" class="under-construction"><img src="images/icons/farsight.png" alt="" width="72" height="72"><span>Farsight</span><em>under construction</em></a></li>
-        </ul>
-        <button type="button" class="shelf-arrow" id="shelf-next" aria-label="Next project">&#9654;</button>
-      </section>
-
-      <div class="feature" id="feature">
-        <div class="feature-head">
-          <span>Selected project</span>
-          <span id="feature-count" aria-live="polite"></span>
-        </div>
-
-        <article class="project" id="breakfast-ball">
-          <figure class="thumb">
-            <a href="images/shots/breakfast-ball.jpg"><img src="images/shots/breakfast-ball.jpg" alt="A golf hole seen from above: a green on a peninsula, a river and trees" width="900" height="472"></a>
-            <figcaption>Three holes a day, on real courses.</figcaption>
-          </figure>
-          <h3><a href="https://breakfast-ball.pages.dev/">Breakfast Ball</a></h3>
-          <p>
-            A daily golf game. Everyone gets the same three holes on a real course each day, and the
-            fewest strokes wins the group chat.
-          </p>
-          <dl class="facts">
-            <dt>Kind</dt><dd>Web game, made for phones</dd>
-            <dt>Built with</dt><dd>JavaScript, HTML5 Canvas, Web Audio</dd>
-            <dt>Status</dt><dd>Live</dd>
-          </dl>
-          <p class="actions">
-            <a class="button" href="https://breakfast-ball.pages.dev/">Play it <span aria-hidden="true">&raquo;</span></a>
-            <span class="note">Best on a phone.</span>
-          </p>
-        </article>
-
-        <article class="project" id="momentum">
-          <figure class="thumb portrait">
-            <a href="images/shots/momentum.jpg"><img src="images/shots/momentum.jpg" alt="Momentum's sign-in screen on a phone" width="390" height="844" loading="lazy"></a>
-            <figcaption>The way in. Everything past it is tied to an account.</figcaption>
-          </figure>
-          <h3><a href="https://austintwolff.github.io/momentum/">Momentum</a></h3>
-          <p>
-            A workout app for iOS that scores each workout, in the style of Oura's recovery score,
-            and tracks progressive overload over time. I built it to replace a paid fitness tracker,
-            then added what that one was missing.
-          </p>
-          <dl class="facts">
-            <dt>Kind</dt><dd>iOS app, also on the web</dd>
-            <dt>Built with</dt><dd>React Native (Expo), TypeScript, Supabase</dd>
-            <dt>Status</dt><dd>Live</dd>
-          </dl>
-          <p class="actions">
-            <a class="button" href="https://austintwolff.github.io/momentum/">Use it <span aria-hidden="true">&raquo;</span></a>
-            <a href="https://github.com/austintwolff/momentum">Source code</a>
-            <span class="note">Needs a free account.</span>
-          </p>
-        </article>
-
-        <article class="project" id="dreamshot">
-          <figure class="thumb">
-            <a href="images/shots/dreamshot.jpg"><img src="images/shots/dreamshot.jpg" alt="A white floatplane seen from behind, flying up a forested mountain valley towards a lake" width="900" height="506" loading="lazy"></a>
-            <figcaption>Terrain built from real elevation data and satellite imagery.</figcaption>
-          </figure>
-          <h3><a href="https://austintwolff.github.io/dreamshot/">DreamShot</a></h3>
-          <p>
-            A 3D terrain explorer and flight simulator that runs in the browser. It can build a
-            to-scale world of anywhere on Earth from public elevation data, satellite imagery and
-            OpenStreetMap. You can walk it, fly four aircraft over it and take photographs.
-          </p>
-          <dl class="facts">
-            <dt>Kind</dt><dd>Simulator, best on a laptop</dd>
-            <dt>Built with</dt><dd>Three.js, custom GLSL shaders, JavaScript, Web Audio, Claude Code</dd>
-            <dt>Status</dt><dd>Live, as a demo copy</dd>
-          </dl>
-          <p class="actions">
-            <a class="button" href="https://austintwolff.github.io/dreamshot/">Fly it <span aria-hidden="true">&raquo;</span></a>
-            <a href="https://github.com/austintwolff/dreamshot">Source code</a>
-            <span class="note">The first load is about 30 MB. Click Explore, then press F to fly.</span>
-          </p>
-        </article>
-
-        <article class="project" id="hyperdrama-rig">
-          <figure class="thumb">
-            <a href="images/shots/hyperdrama-rig.jpg"><img src="images/shots/hyperdrama-rig.jpg" alt="A 3D concert stage lit in amber, with light panels above the stage and a crowd in front" width="900" height="562" loading="lazy"></a>
-            <figcaption>The rig during a drop, seen from front of house.</figcaption>
-          </figure>
-          <h3><a href="lightshow/">Hyperdrama Rig</a></h3>
-          <p>
-            A concert lighting rig in 3D. Load a track and it works out the tempo and the sections,
-            then programs a light show to it that you can watch from the pit, the side or front of
-            house.
-          </p>
-          <dl class="facts">
-            <dt>Kind</dt><dd>Web toy, best on a laptop</dd>
-            <dt>Built with</dt><dd>Three.js, Web Audio API</dd>
-            <dt>Status</dt><dd>Live</dd>
-          </dl>
-          <p class="actions">
-            <a class="button" href="lightshow/">Use it <span aria-hidden="true">&raquo;</span></a>
-            <a href="https://github.com/austintwolff/portfolio-website/tree/main/lightshow">Source code</a>
-            <span class="note">Bring an audio file.</span>
-          </p>
-        </article>
-
-        <article class="project" id="fogline">
-          <figure class="thumb">
-            <a href="images/shots/fogline.jpg"><img src="images/shots/fogline.jpg" alt="A map of San Francisco with each neighborhood shaded from pale yellow to dark red, beside a panel of sliders" width="900" height="585" loading="lazy"></a>
-            <figcaption>Darker neighborhoods fit the chosen weights better.</figcaption>
-          </figure>
-          <h3><a href="https://austintwolff.github.io/fogline/">Fogline</a></h3>
-          <p>
-            A map of San Francisco that scores each neighborhood on 20 measures, such as sunshine,
-            safety, transit, rent and parks. You set how much each one matters with sliders, and the
-            map and rankings update as you move them. I built it to decide where to look for an
-            apartment.
-          </p>
-          <dl class="facts">
-            <dt>Kind</dt><dd>Livability dashboard, best on a laptop</dd>
-            <dt>Built with</dt><dd>D3, JavaScript, Python and Shapely for the data</dd>
-            <dt>Status</dt><dd>Live</dd>
-          </dl>
-          <p class="actions">
-            <a class="button" href="https://austintwolff.github.io/fogline/">Use it <span aria-hidden="true">&raquo;</span></a>
-            <a href="https://github.com/austintwolff/fogline">Source code</a>
-            <span class="note">A snapshot of public data from October 2026.</span>
-          </p>
-        </article>
-
-        <article class="project pending" id="health">
-          <h3>Health Knowledge Base</h3>
-          <p>
-            A private system where an AI agent keeps a structured record of my health: a daily log,
-            a wiki of what is known and how sure we are, and dashboards built from both. I dictate
-            or type a check-in each day. The agent files it, pulls my wearable data, checks it
-            against the history and updates the record.
-          </p>
-          <ul>
-            <li>The agent maintains about 230 interlinked wiki pages, and every claim in them carries a confidence score and an evidence tier.</li>
-            <li>Two scripts must pass before any change is committed. One checks that the records agree with each other; the other blocks anything on a do-not-suggest list.</li>
-            <li>A phone app encrypts each entry in the browser before upload, so the database only ever holds ciphertext.</li>
-          </ul>
-          <dl class="facts">
-            <dt>Kind</dt><dd>Personal knowledge base, run by an AI agent</dd>
-            <dt>Built with</dt><dd>Claude Code, Markdown, CSV, Git, Python, the Oura API, Supabase, Web Crypto</dd>
-            <dt>Status</dt><dd>In daily use. Private by design, so there is no demo.</dd>
-          </dl>
-        </article>
-
-        <article class="project under-construction" id="farsight">
-          <figure class="thumb">
-            <a href="images/shots/farsight.jpg"><img src="images/shots/farsight.jpg" alt="A globe on a dark green sky with yellow and red dots on the western United States" width="900" height="562" loading="lazy"></a>
-            <figcaption>The globe: yellow for places to go, red for places been.</figcaption>
-          </figure>
-          <h3><a class="new" href="https://austintwolff.github.io/backpacking_app/">Farsight</a></h3>
-          <p class="notice">
-            <b>This project is under construction.</b> It is being built right now, so things move
-            and occasionally break.
-          </p>
-          <p>
-            A place to keep everywhere you want to go and everywhere you have been: a globe of pins,
-            a ranked wishlist, and trip reports written up like old trail journals.
-          </p>
-          <dl class="facts">
-            <dt>Kind</dt><dd>Mobile and web app</dd>
-            <dt>Built with</dt><dd>React Native (Expo), TypeScript, MapLibre</dd>
-            <dt>Status</dt><dd>In progress</dd>
-          </dl>
-          <p class="actions">
-            <a class="button" href="https://austintwolff.github.io/backpacking_app/">Peek at it <span aria-hidden="true">&raquo;</span></a>
-            <a href="https://github.com/austintwolff/backpacking_app">Source code</a>
-          </p>
-        </article>
-      </div>
-
-      <h2 id="education">Education</h2>
-      <p>
-        B.S. in Biochemistry, with a Psychology field of study, from the University of Texas at
-        Austin (2021). University Honors.
-      </p>
-
-      <h2 id="contact">Contact</h2>
-      <ul class="plain">
-        <li><b>Email</b> <a href="mailto:austintwolff@icloud.com">austintwolff@icloud.com</a></li>
-        <li><b>LinkedIn</b> <a href="https://www.linkedin.com/in/awolff98/">linkedin.com/in/awolff98</a></li>
-        <li><b>GitHub</b> <a href="https://github.com/austintwolff">github.com/austintwolff</a></li>
-      </ul>
-
-      <div id="catlinks">
-        <a href="#top">Categories</a>:
-        <span>Technology consultants</span> |
-        <span>People who build things</span> |
-        <span>Biochemists by training</span> |
-        <span>Backpackers</span>
-      </div>
-    </main>
-
-    <footer id="footer">
-      <p>This page was last modified on 8 December 2026.</p>
-      <p>Laid out as a tribute to the web of the early 2000s.</p>
-    </footer>
+<main id="content">
+<div class="hero" id="top">
+  <img class="photo" alt="Austin Wolff" src="images/headshot.jpg">
+  <div class="herotext">
+  <p class="eyebrow">Austin Wolff</p>
+  <h1>Technology Consultant and AI Builder</h1>
+  <p class="lead">Over the past four years at Deloitte, I have advised executives at universities and academic medical centers on technology and generative AI. Outside of client work, I build AI agents, apps and prototypes end to end with Claude Code, LLM APIs and Python.</p>
+  <p class="where">Currently based in Austin, Texas. Relocating to San Francisco in early 2027.</p>
+  <div class="btns">
+    <a class="btn primary" href="#work">See the work</a>
+    <a class="btn" href="Austin-Wolff-Resume.pdf">Resume (PDF)</a>
+    <a class="btn" href="mailto:austintwolff@icloud.com">Email</a>
+    <a class="btn" href="https://www.linkedin.com/in/awolff98">LinkedIn</a>
+  </div>
   </div>
 </div>
 
-<script src="site.js"></script>
+<section id="work">
+  <h2>Featured Projects</h2>
+  <p class="sub">Four projects I designed and built. Click the Details arrow on any of them for what I built and how.</p>
+  <div class="cards">
+
+    <article class="card">
+      <div class="tags"><span class="tag ai">3D + AI image models</span><span class="tag">Live demo</span></div>
+      <h3>Custom Flight Simulator</h3>
+      <p>A flight simulator that runs in the browser and can build a to-scale 3D world of anywhere on Earth. Search for a place and it assembles the terrain from real elevation data, satellite imagery and OpenStreetMap, up to about 60 km across. Explore on foot or fly four aircraft through changing weather, golden light and storms.</p>
+      <p class="stack">Three.js · Custom GLSL shaders · JavaScript · Web Audio · Built with Claude Code</p>
+      <video class="clip" src="media/flight-sim.mp4" poster="media/flight-sim-poster.jpg" autoplay muted loop playsinline controls aria-label="A jet flying over the Sierra Nevada in the flight simulator"></video>
+      <div class="links"><a href="https://austintwolff.github.io/dreamshot/">Open the live demo</a></div>
+      <details>
+        <summary>Details</summary>
+        <dl>
+          <dt>What I built</dt>
+          <dd>
+            <ul class="pts">
+              <li><strong>Worlds on demand.</strong> Type in any place on Earth and the sim builds it to scale, in five sizes from about 15 km to about 60 km across. Saved places keep your notes.</li>
+              <li><strong>Flying and walking.</strong> Four aircraft with a physics-based flight model, including rudder, power and brakes. You can also get out and explore on foot. Works with a keyboard or an Xbox controller.</li>
+              <li><strong>Atmosphere.</strong> Weather, sound, and an optional mode with golden light, god-rays, valley mist and roaming storms.</li>
+              <li><strong>Photography.</strong> Take a shot in the sim and send it to an AI image model, which returns a photorealistic landscape photo. You choose the model, and the picker shows the cost per photo. Shots are kept in a camera roll.</li>
+            </ul>
+          </dd>
+          <dt>How</dt>
+          <dd>Three.js with custom GLSL shaders, JavaScript and Web Audio. The terrain is assembled in the browser from public elevation tiles, satellite imagery and OpenStreetMap features. The hardest part was tuning: getting the terrain to look as realistic as possible while keeping a frame rate that holds up in a browser. The photography mode is turned off in the public demo, because every shot calls a paid image API.</dd>
+        </dl>
+      </details>
+    </article>
+
+    <article class="card">
+      <div class="tags"><span class="tag">Web game</span><span class="tag">Live</span></div>
+      <h3>Breakfast Ball</h3>
+      <p>A simple but difficult daily golf game for phones, made to be shared in a group chat the way Wordle is. Everyone plays the same three holes each day, and fewest strokes wins. Some courses are real ones, including a few in Austin. Others are fantasy courses based on real places.</p>
+      <p class="stack">JavaScript · HTML5 Canvas · Web Audio · Built with Claude Code</p>
+      <div class="phones"><div class="phone shot"><img alt="Angels Landing hole, seen from above" src="images/shots/breakfast-ball-1.jpg"></div><div class="phone shot"><img alt="Iceberg Lake hole with the aiming line and power meter" src="images/shots/breakfast-ball-2.jpg"></div><div class="phone shot"><img alt="Island Green hole with the ball in flight" src="images/shots/breakfast-ball-3.jpg"></div></div>
+      <div class="links"><a href="https://breakfast-ball.pages.dev/">Play it</a> <span style="color:var(--muted);font-weight:400">(designed for mobile)</span></div>
+      <details>
+        <summary>Details</summary>
+        <dl>
+          <dt>What I built</dt>
+          <dd>A golf game that is simple to play and hard to score well on. It has multiple real courses, some of them in Austin so my college friends and I can replay places we know, and fantasy courses set in real places such as national parks.</dd>
+          <dt>How</dt>
+          <dd>The courses are built from satellite map data. I spent most of my time on the ball physics and the controls, so the game is easy to pick up but still hard to post a good score on.</dd>
+        </dl>
+      </details>
+    </article>
+
+    <article class="card">
+      <div class="tags"><span class="tag ai">AI agent</span><span class="tag">Private, in daily use</span></div>
+      <h3>Personal Health Knowledge System</h3>
+      <p>A private knowledge base that an AI agent maintains. It keeps about 230 linked wiki pages on genetic variants, conditions and medications alongside my genetic testing, blood work and Oura data, and answers questions from those sources instead of model recall.</p>
+      <p class="stack">Claude Code · Claude Skills · Python · Markdown and CSV · Git · Oura API · Supabase · Web Crypto</p>
+      <div class="diagramwrap"><svg class="diagram wide" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">Health knowledge base: how it works</title>
+  <desc id="d">Architecture diagram. A daily check-in reaches an agent in chat or through a phone app that encrypts entries before upload. The agent also pulls wearable data, then writes wiki pages and data files on one computer. Checks must pass before a commit. A research skill answers questions from the wiki and data, and dashboards show the results.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#8fb4ff"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="600" fill="#0a0f1b"/>
+
+  <text x="40" y="50" font-size="22" font-weight="600" fill="#eef1f7">Health knowledge base: how it works</text>
+  <text x="40" y="76" font-size="13" fill="#97a1b5">A daily check-in goes in. Checked files, answers and dashboards come out.</text>
+
+  <!-- local boundary -->
+  <rect x="548" y="112" width="1028" height="424" rx="10" fill="none" stroke="#2a3654" stroke-width="1" stroke-dasharray="5 5"/>
+  <rect x="564" y="103" width="342" height="18" fill="#0a0f1b"/>
+  <text x="572" y="116" font-size="12" fill="#97a1b5">Stays on my computer: plain files, local git, no remote</text>
+
+  <!-- arrows -->
+  <g fill="none" stroke="#8fb4ff" stroke-width="1.5">
+    <path d="M145 278V228" marker-end="url(#a)"/>
+    <path d="M250 324H564" marker-end="url(#a)"/>
+    <path d="M250 182H302" marker-start="url(#a)" marker-end="url(#a)"/>
+    <path d="M512 182H669V278" marker-start="url(#a)" marker-end="url(#a)"/>
+    <path d="M250 466H669V370" marker-end="url(#a)"/>
+    <path d="M774 324H826" marker-end="url(#a)"/>
+    <path d="M800 324V182H826" marker-end="url(#a)"/>
+    <path d="M1036 182H1062V466H1088" marker-end="url(#a)"/>
+    <path d="M1036 324H1088" marker-end="url(#a)"/>
+    <path d="M1298 324H1350" marker-end="url(#a)"/>
+  </g>
+  <g fill="#8fb4ff">
+    <circle cx="800" cy="324" r="3"/>
+    <circle cx="1062" cy="324" r="3"/>
+  </g>
+
+  <!-- arrow labels -->
+  <g font-size="11.5" fill="#97a1b5">
+    <text x="157" y="257">by phone</text>
+    <text x="407" y="314" text-anchor="middle">in chat</text>
+    <text x="560" y="172">sync script</text>
+    <text x="407" y="456" text-anchor="middle">pulled by script</text>
+    <text x="1324" y="314" text-anchor="middle">commit</text>
+  </g>
+
+  <!-- boxes -->
+  <g fill="#0e1422" stroke="#2a3654" stroke-width="1">
+    <rect x="40" y="136" width="210" height="92" rx="10"/>
+    <rect x="302" y="136" width="210" height="92" rx="10"/>
+    <rect x="40" y="278" width="210" height="92" rx="10"/>
+    <rect x="40" y="420" width="210" height="92" rx="10"/>
+    <rect x="564" y="278" width="210" height="92" rx="10" stroke="#8fb4ff"/>
+    <rect x="826" y="136" width="210" height="92" rx="10"/>
+    <rect x="826" y="278" width="210" height="92" rx="10"/>
+    <rect x="1088" y="278" width="210" height="92" rx="10"/>
+    <rect x="1088" y="420" width="210" height="92" rx="10"/>
+    <rect x="1350" y="278" width="210" height="92" rx="10"/>
+  </g>
+
+  <g text-anchor="middle" font-size="16" font-weight="600" fill="#eef1f7">
+    <text x="145" y="178">Phone app</text>
+    <text x="407" y="178">Encrypted cloud store</text>
+    <text x="145" y="320">Daily check-in</text>
+    <text x="145" y="462">Wearable data</text>
+    <text x="669" y="320">Agent files the entry</text>
+    <text x="931" y="178">Wiki pages</text>
+    <text x="931" y="320">Data files</text>
+    <text x="1193" y="320">Consistency checks</text>
+    <text x="1193" y="462">Research skill</text>
+    <text x="1455" y="320">Dashboards</text>
+  </g>
+
+  <g text-anchor="middle" font-size="12.5" fill="#97a1b5">
+    <text x="145" y="202">encrypts entries on device</text>
+    <text x="407" y="202">holds ciphertext only</text>
+    <text x="145" y="344">spoken or typed</text>
+    <text x="145" y="486">sleep and activity readings</text>
+    <text x="669" y="344">reads, asks, writes files</text>
+    <text x="931" y="202">linked notes with sources</text>
+    <text x="931" y="344">logs, tables, lab results</text>
+    <text x="1193" y="344">must pass before any commit</text>
+    <text x="1193" y="486">answers from wiki and data</text>
+    <text x="1455" y="344">calendar and summary views</text>
+  </g>
+
+  <text x="40" y="574" font-size="12" fill="#97a1b5">Structure only. No personal data shown.</text>
+</svg><svg class="diagram tall" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 1084" role="img" aria-label="Health knowledge base: how it works. A daily check-in reaches an agent in chat or through a phone app that encrypts entries before upload. The agent also pulls wearable data, then writes wiki pages and data files on one computer. Checks must pass before a commit. A research skill answers questions from the wiki and data, and dashboards show the results." font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"><defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8fb4ff"/></marker></defs><rect width="380" height="1084" fill="#0a0f1b"/><text x="14" y="32" font-size="18" font-weight="600" fill="#eef1f7">Health knowledge base: how it works</text><text x="14" y="54" font-size="12" fill="#97a1b5">A daily check-in goes in. Checked files, answers</text><text x="14" y="70" font-size="12" fill="#97a1b5">and dashboards come out.</text><rect x="6" y="494" width="368" height="546" rx="10" fill="none" stroke="#2a3654" stroke-width="1" stroke-dasharray="5 5"/><text x="282" y="966" text-anchor="middle" font-size="12" font-weight="600" fill="#b9c1d1">Stays on my computer</text><text x="282" y="984" text-anchor="middle" font-size="11.5" fill="#97a1b5">plain files, local git,</text><text x="282" y="999" text-anchor="middle" font-size="11.5" fill="#97a1b5">no remote</text><g fill="none" stroke="#8fb4ff" stroke-width="1.5"><path d="M150 182V204H98V226" marker-end="url(#a2)"/><path d="M190 182V522" marker-end="url(#a2)"/><path d="M98 318V362" marker-start="url(#a2)" marker-end="url(#a2)"/><path d="M98 454V474H130V522" marker-start="url(#a2)" marker-end="url(#a2)"/><path d="M282 454V474H250V522" marker-end="url(#a2)"/><path d="M130 614V636H98V658" marker-end="url(#a2)"/><path d="M250 614V636H282V658" marker-end="url(#a2)"/><path d="M98 750V794" marker-end="url(#a2)"/><path d="M282 750V794" marker-end="url(#a2)"/><path d="M98 772H282"/><path d="M98 886V930" marker-end="url(#a2)"/></g><g fill="#8fb4ff"><circle cx="98" cy="772" r="3"/><circle cx="282" cy="772" r="3"/></g><g font-size="11.5" fill="#97a1b5"><text x="92" y="198" text-anchor="end">by phone</text><text x="197" y="276">in chat</text><text x="90" y="470" text-anchor="end">sync script</text><text x="290" y="470">pulled by script</text><text x="106" y="912">commit</text></g><rect x="106" y="90" width="168" height="92" rx="10" fill="#0e1422" stroke="#2a3654" stroke-width="1"/><text x="190" y="131.5" text-anchor="middle" font-size="15" font-weight="600" fill="#eef1f7">Daily check-in</text><text x="190" y="150.5" text-anchor="middle" font-size="12" fill="#97a1b5">spoken or typed</text><rect x="14" y="226" width="168" height="92" rx="10" fill="#0e1422" stroke="#2a3654" stroke-width="1"/><text x="98" y="260" text-anchor="middle" font-size="15" font-weight="600" fill="#eef1f7">Phone app</text><text x="98" y="279" text-anchor="middle" font-size="12" fill="#97a1b5">encrypts entries</text><text x="98" y="294" text-anchor="middle" font-size="12" fill="#97a1b5">on device</text><rect x="14" y="362" width="168" height="92" rx="10" fill="#0e1422" stroke="#2a3654" stroke-width="1"/><text x="98" y="394.5" text-anchor="middle" font-size="15" font-weight="600" fill="#eef1f7">Encrypted</text><text x="98" y="412.5" text-anchor="middle" font-size="15" font-weight="600" fill="#eef1f7">cloud store</text><text x="98" y="431.5" text-anchor="middle" font-size="12" fill="#97a1b5">holds ciphertext only</text><rect x="198" y="362" width="168" height="92" rx="10" fill="#0e1422" stroke="#2a3654" stroke-width="1"/><text x="282" y="396" text-anchor="middle" font-size="15" font-weight="600" fill="#eef1f7">Wearable data</text><text x="282" y="415" text-anchor="middle" font-size="12" fill="#97a1b5">sleep and activity</text><text x="282" y="430" text-anchor="middle" font-size="12" fill="#97a1b5">readings</text><rect x="70" y="522" width="240" height="92" rx="10" fill="#0e1422" stroke="#8fb4ff" stroke-width="1"/><text x="190" y="563.5" text-anchor="middle" font-size="15" font-weight="600" fill="#eef1f7">Agent files the entry</text><text x="190" y="582.5" text-anchor="middle" font-size="12" fill="#97a1b5">reads, asks, writes files</text><rect x="14" y="658" width="168" height="92" rx="10" fill="#0e1422" stroke="#2a3654" stroke-width="1"/><text x="98" y="692" text-anchor="middle" font-size="15" font-weight="600" fill="#eef1f7">Wiki pages</text><text x="98" y="711" text-anchor="middle" font-size="12" fill="#97a1b5">linked notes</text><text x="98" y="726" text-anchor="middle" font-size="12" fill="#97a1b5">with sources</text><rect x="198" y="658" width="168" height="92" rx="10" fill="#0e1422" stroke="#2a3654" stroke-width="1"/><text x="282" y="692" text-anchor="middle" font-size="15" font-weight="600" fill="#eef1f7">Data files</text><text x="282" y="711" text-anchor="middle" font-size="12" fill="#97a1b5">logs, tables,</text><text x="282" y="726" text-anchor="middle" font-size="12" fill="#97a1b5">lab results</text><rect x="14" y="794" width="168" height="92" rx="10" fill="#0e1422" stroke="#2a3654" stroke-width="1"/><text x="98" y="828" text-anchor="middle" font-size="15" font-weight="600" fill="#eef1f7">Consistency checks</text><text x="98" y="847" text-anchor="middle" font-size="12" fill="#97a1b5">must pass before</text><text x="98" y="862" text-anchor="middle" font-size="12" fill="#97a1b5">any commit</text><rect x="198" y="794" width="168" height="92" rx="10" fill="#0e1422" stroke="#2a3654" stroke-width="1"/><text x="282" y="828" text-anchor="middle" font-size="15" font-weight="600" fill="#eef1f7">Research skill</text><text x="282" y="847" text-anchor="middle" font-size="12" fill="#97a1b5">answers from</text><text x="282" y="862" text-anchor="middle" font-size="12" fill="#97a1b5">wiki and data</text><rect x="14" y="930" width="168" height="92" rx="10" fill="#0e1422" stroke="#2a3654" stroke-width="1"/><text x="98" y="964" text-anchor="middle" font-size="15" font-weight="600" fill="#eef1f7">Dashboards</text><text x="98" y="983" text-anchor="middle" font-size="12" fill="#97a1b5">calendar and</text><text x="98" y="998" text-anchor="middle" font-size="12" fill="#97a1b5">summary views</text><text x="14" y="1066" font-size="11.5" fill="#97a1b5">Structure only. No personal data shown.</text></svg></div>
+      <details>
+        <summary>Details</summary>
+        <dl>
+          <dt>What I built</dt>
+          <dd>My health data lived in separate places: genetic testing, blood work, wearable data and notes from doctor visits. This puts it in one record that an agent keeps current. I dictate or type a daily check-in. The agent files it, pulls my wearable data, checks it against my history and updates the record. It also generates dashboards from the data. I use it daily. There is no public demo because it holds my medical data.</dd>
+          <dt>How</dt>
+          <dd>A custom Claude Skill searches the reference library and my own data together. Every claim in the wiki carries a confidence score and an evidence tier. Two scripts must pass before any change is saved: one checks that records agree with each other, and one blocks anything on a do-not-suggest list. A phone app encrypts entries in the browser before upload, so the database only holds ciphertext.</dd>
+        </dl>
+      </details>
+    </article>
+
+    <article class="card">
+      <div class="tags"><span class="tag">3D + audio analysis</span><span class="tag">Live demo</span></div>
+      <h3>Concert Simulator</h3>
+      <p>Virtual concert stages with full lighting rigs, in the browser. Load a track and it works out the tempo and sections, then builds and runs a light show made for that song. No two shows are the same. I designed the stages around some of my favorite acts. Watch from the pit, the side, or front of house.</p>
+      <p class="stack">Three.js · Web Audio API · Built with Claude Code</p>
+      <video class="clip wide" src="media/concert-sim.mp4" poster="media/concert-sim-poster.jpg" autoplay muted loop playsinline controls aria-label="A virtual concert stage running a green light show in front of a crowd"></video>
+      <p class="cap">Silent clip. Open the live demo and load a track to see it with sound.</p>
+      <div class="links"><a href="lightshow/">Open the live demo</a></div>
+      <details>
+        <summary>Details</summary>
+        <dl>
+          <dt>What I built</dt>
+          <dd>Multiple virtual stages, each with a full lighting rig. You give it an audio file, and it builds and runs a light show made specifically for that track. I designed each stage around one of my favorite acts. No two songs get the same show, and even within one show the rig keeps changing what it does on its own, which keeps it interesting to watch.</dd>
+          <dt>How</dt>
+          <dd>The Web Audio API analyzes the track for tempo and sections, and that analysis drives the lights, which are rendered in Three.js. I custom designed each stage and its lighting setup, and the lights move in time with the different parts of the track. I built a lot of variation into how a show can unfold, and the rig chooses among those options by itself as the track plays.</dd>
+        </dl>
+      </details>
+    </article>
+
+
+  </div>
+</section>
+
+<section id="more">
+  <h2>More Builds</h2>
+  <p class="sub">Other things I have designed and built.</p>
+  <div class="grid2">
+    <article class="card small">
+      <div class="tags"><span class="tag">iPhone app</span></div>
+      <h3>Fitness Tracker</h3>
+      <p>An iPhone app that scores each workout in the style of Oura's recovery score and tracks progressive overload over time. Built to replace the paid tracker I was using. React Native (Expo), TypeScript and Supabase.</p>
+    </article>
+    <article class="card small">
+      <div class="tags"><span class="tag ai">RAG</span><span class="tag">2024</span></div>
+      <h3>Clinical Notes RAG Assistant</h3>
+      <p>Reads a photo of a clinical note, retrieves the relevant parts of the patient's history, and generates insights grounded in that record. Python and LangChain, with synthetic patient data. Built before I was using Claude Code.</p>
+    </article>
+    <article class="card small">
+      <div class="tags"><span class="tag">Data dashboard</span><span class="tag">Live</span></div>
+      <h3>Fogline</h3>
+      <p>A San Francisco map that scores each neighborhood on 20 measures, with sliders to set the weights. Built to decide where to look for an apartment.</p>
+      <div class="links"><a href="https://austintwolff.github.io/fogline/">Open it</a></div>
+    </article>
+  </div>
+</section>
+
+<section id="consulting">
+  <h2>Consulting and Speaking</h2>
+  <p class="sub">Deloitte Consulting, 2022 to present, advising higher education institutions and academic medical centers.</p>
+  <ul class="plain">
+    <li>Led the IT workstream of a shared-services consolidation across three California State University campuses, designing a 170-person IT organization with the CIO and CEO.</li>
+    <li>Diagnosed AI readiness at a top-10 private research university and wrote the roadmap for AI deployment, drawing on 30+ stakeholder interviews.</li>
+    <li>Reviewed 900+ applications at UC Irvine and identified $2M+ in projected annual contract savings.</li>
+  </ul>
+  <div class="cards" style="margin-top:26px">
+    <article class="card">
+      <div class="tags"><span class="tag ai">Claude workflow</span><span class="tag">Built for client work</span></div>
+      <h3>AI Interview Synthesis Workflow</h3>
+      <p>A two-stage Claude workflow for client assessments. Stage one synthesizes stakeholder interview notes against predefined criteria into a structured Excel dataset. Stage two queries that dataset to surface findings and draft report content. Shared with other Deloitte teams.</p>
+      <p class="stack">Claude · Claude in Excel</p>
+      <details>
+        <summary>Details</summary>
+        <dl>
+          <dt>What I built</dt>
+          <dd>A client assessment produces a large set of stakeholder interview notes, and turning them into consistent findings by hand is slow. This is a workflow in two stages, with a structured dataset between them. No screenshots, because the inputs are client material.</dd>
+          <dt>How</dt>
+          <dd>The criteria are set before any synthesis, so every interview is read the same way. The dataset sits between the two stages, so each finding can be traced back to the interview notes behind it.</dd>
+        </dl>
+      </details>
+    </article>
+  </div>
+  <div class="talk">
+    <div class="tags"><span class="tag ai">Conference talk</span><span class="tag">EDUCAUSE 2026 Annual Conference</span></div>
+    <h3 style="margin-top:10px">From Cost Centers to Catalysts</h3>
+    <p>I created the content and co-presented with the CIO of the San Francisco Bay Region Network, on building one consolidated IT organization across three campuses.</p>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <h2>About</h2>
+  <p>I studied biochemistry at UT Austin. During my time there I also worked in research: on an 18-site clinical study of a diagnostic tool for traumatic brain injuries, and before that at a genomics company, turning research papers into guidance for physicians.</p>
+  <p>Since 2022 I have worked in the technology industry at Deloitte Consulting, helping university and medical center executives solve their toughest technology-related problems. Most of that work follows a similar process: interview the people involved, define the problem, then recommend a solution and, when it is in scope, implement it.</p>
+  <p>I am a creative and a builder at heart. I enjoy designing and building software, and outside of work I am an avid hiker, backpacker and photographer.</p>
+  <p>B.S. Biochemistry, Pre-Medical Track, University of Texas at Austin, 2021. University Honors.</p>
+</section>
+
+<section id="contact" style="border-bottom:0">
+  <h2 style="margin-bottom:16px">Contact</h2>
+  <div class="contact">
+    <a href="mailto:austintwolff@icloud.com">austintwolff@icloud.com</a>
+    <a href="https://www.linkedin.com/in/awolff98">linkedin.com/in/awolff98</a>
+    <a href="Austin-Wolff-Resume.pdf">Resume (PDF)</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div>Last updated December 2026.</div>
+</footer>
+
+</div>
 </body>
 </html>
